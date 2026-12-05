@@ -1,0 +1,16 @@
+OK     Testpad TP15 (VBAT_LADE) beschriftet „VBL“
+OK     Testpad TP14 (GND) beschriftet „GND“
+OK     Testpad TP13 (LADER_VIN) beschriftet „VIN“
+OK     Testpad TP16 (LADER_STAT) beschriftet „STAT“
+OK     Polungsmarke U8 (JLC_SOT-583-8_TPS2116DRL)
+OK     Polungsmarke U5 (JLC_WSON-8_2x2_BQ25172)
+OK     Polungsmarke J1 (JLC_USB-C_HRO_TYPE-C-31-M-12)
+OK     Polungsmarke D1 (JLC_D_SMF_SOD-123FL)
+OK     Polungsmarke J5 (JLC_JST_SH_SM02B-SRSS-TB)
+OK     Polungsmarke J6 (JLC_JST_SH_SM07B-SRSS-TB)
+OK     Siebdruck enthält „TR L“
+OK     Siebdruck enthält „KABEL R“
+OK     Siebdruck enthält „USB 5V“
+OK     Siebdruck enthält „Kopfhörer L · Entwurf 6“
+OK     Datum 01.12.2026 im Siebdruck
+OK     54 Texte auf KI-Verweise/persönliche Angaben geprüft (15 im Siebdruck)

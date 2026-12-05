@@ -1,0 +1,27 @@
+[
+ [
+  "Paar 0,16 mm, nur Platte, h 1,51 (Wiederholung)",
+  126.3,
+  3.1
+ ],
+ [
+  "Paar 0,16 mm, nur Platte, h 1,00 (Probe der Empfindlichkeit)",
+  125.9,
+  3.1
+ ],
+ [
+  "Paar 0,16 mm, OHNE Platte (Luecke, Platte 3 mm tiefer), ohne koplanar",
+  126.7,
+  3.09
+ ],
+ [
+  "Einzelleiter, OHNE Platte (3 mm tiefer), ohne koplanar",
+  198.9,
+  2.1
+ ],
+ [
+  "Paar 0,16 mm, Luecke 3 mm tiefer, koplanar 0,2",
+  117.9,
+  3.09
+ ]
+]

@@ -1,0 +1,103 @@
+S1 R leer (Voc 3.0 V): VBUS_R nach 5 ms 4.975 V | Lader aktiv ab 0.71 ms nach Einstecken | stationaer: J9 4.975 V, U8-Ausgang 4.940 V, OUT 3.055 V, VIN-VOUT 1884 mV, I_ch 80.0 mA, I_USB 127 mA, VAMP 4.695 V, VCHG 4.674 V, Pverlust Lader 151 mW, Ladestrom-Max 80 mA
+   VAMP min im Einsteckfenster 2.741 V (vor Einstecken 2.741 V)
+S1 R mitte (Voc 3.9 V): VBUS_R nach 5 ms 4.975 V | Lader aktiv ab 0.83 ms nach Einstecken | stationaer: J9 4.975 V, U8-Ausgang 4.940 V, OUT 3.955 V, VIN-VOUT 984 mV, I_ch 80.0 mA, I_USB 127 mA, VAMP 4.695 V, VCHG 4.674 V, Pverlust Lader 79 mW, Ladestrom-Max 80 mA
+   VAMP min im Einsteckfenster 3.641 V (vor Einstecken 3.641 V)
+S1 R voll (Voc 4.4 V): VBUS_R nach 5 ms 4.975 V | Lader aktiv ab 0.93 ms nach Einstecken | stationaer: J9 4.975 V, U8-Ausgang 4.940 V, OUT 4.455 V, VIN-VOUT 484 mV, I_ch 80.0 mA, I_USB 127 mA, VAMP 4.695 V, VCHG 4.674 V, Pverlust Lader 39 mW, Ladestrom-Max 80 mA
+   VAMP min im Einsteckfenster 4.141 V (vor Einstecken 4.141 V)
+S2 Ladereserve (Pfad, Quelle[V], Akku Voc[V] -> VIN-VOUT [mV], Ladestrom [mA], Lader aktiv, Zellenklemme Q4-Seite VBAT [V]); Annahme: gleichzeitig Modul aus VCHG (R) 40 mA + Verstaerker 15 mA
+   R 4.75 3.0 -> 1634 mV   80.0 mA  aktiv 1  VBAT 3.024
+   R 4.75 3.6 -> 1034 mV   80.0 mA  aktiv 1  VBAT 3.624
+   R 4.75 4.2 ->  434 mV   80.0 mA  aktiv 1  VBAT 4.224
+   R 4.75 4.4 ->  234 mV   80.0 mA  aktiv 1  VBAT 4.424
+   R 4.75 4.5 ->  134 mV   80.0 mA  aktiv 1  VBAT 4.524
+   R 4.75 4.6 ->  141 mV    0.0 mA  aktiv 0  VBAT 4.599
+   R 5.00 3.0 -> 1884 mV   80.0 mA  aktiv 1  VBAT 3.024
+   R 5.00 3.6 -> 1284 mV   80.0 mA  aktiv 1  VBAT 3.624
+   R 5.00 4.2 ->  684 mV   80.0 mA  aktiv 1  VBAT 4.224
+   R 5.00 4.4 ->  484 mV   80.0 mA  aktiv 1  VBAT 4.424
+   R 5.00 4.5 ->  384 mV   80.0 mA  aktiv 1  VBAT 4.524
+   R 5.00 4.6 ->  284 mV   80.0 mA  aktiv 1  VBAT 4.624
+   R 5.25 3.0 -> 2134 mV   80.0 mA  aktiv 1  VBAT 3.024
+   R 5.25 3.6 -> 1534 mV   80.0 mA  aktiv 1  VBAT 3.624
+   R 5.25 4.2 ->  934 mV   80.0 mA  aktiv 1  VBAT 4.224
+   R 5.25 4.4 ->  734 mV   80.0 mA  aktiv 1  VBAT 4.424
+   R 5.25 4.5 ->  634 mV   80.0 mA  aktiv 1  VBAT 4.524
+   R 5.25 4.6 ->  534 mV   80.0 mA  aktiv 1  VBAT 4.624
+   L 4.75 3.0 -> 1661 mV   80.0 mA  aktiv 1  VBAT 3.024
+   L 4.75 3.6 -> 1061 mV   80.0 mA  aktiv 1  VBAT 3.624
+   L 4.75 4.2 ->  461 mV   80.0 mA  aktiv 1  VBAT 4.224
+   L 4.75 4.4 ->  261 mV   80.0 mA  aktiv 1  VBAT 4.424
+   L 4.75 4.5 ->  161 mV   80.0 mA  aktiv 1  VBAT 4.524
+   L 4.75 4.6 ->  151 mV    0.0 mA  aktiv 0  VBAT 4.599
+   L 5.00 3.0 -> 1911 mV   80.0 mA  aktiv 1  VBAT 3.024
+   L 5.00 3.6 -> 1311 mV   80.0 mA  aktiv 1  VBAT 3.624
+   L 5.00 4.2 ->  711 mV   80.0 mA  aktiv 1  VBAT 4.224
+   L 5.00 4.4 ->  511 mV   80.0 mA  aktiv 1  VBAT 4.424
+   L 5.00 4.5 ->  411 mV   80.0 mA  aktiv 1  VBAT 4.524
+   L 5.00 4.6 ->  311 mV   80.0 mA  aktiv 1  VBAT 4.624
+   L 5.25 3.0 -> 2161 mV   80.0 mA  aktiv 1  VBAT 3.024
+   L 5.25 3.6 -> 1561 mV   80.0 mA  aktiv 1  VBAT 3.624
+   L 5.25 4.2 ->  961 mV   80.0 mA  aktiv 1  VBAT 4.224
+   L 5.25 4.4 ->  761 mV   80.0 mA  aktiv 1  VBAT 4.424
+   L 5.25 4.5 ->  661 mV   80.0 mA  aktiv 1  VBAT 4.524
+   L 5.25 4.6 ->  561 mV   80.0 mA  aktiv 1  VBAT 4.624
+S3 nur L: VBUS_L 4.984 V, LADER_VIN 4.981 V, VBUS_R-Netz (U8-VIN1) 50 mV, VBUS_R an J9 35.4 mV, PR1 12 mV, Lader 80 mA, GND-Anhebung L -14.2 mV
+S4 Umschalten U8 (L steckt, R kommt/geht): tBBM [us] -> LADER_VIN-Minimum beim Zuschalten R | Ladestrom-Minimum | Lader-Unterbrechung [us] | LADER_VIN-Min beim Ziehen R | Unterbrechung [us]
+   tBBM    2 us -> 4.298 V |  80 mA |      0 us | 3.886 V |      4 us
+   tBBM    5 us -> 4.306 V |  80 mA |      0 us | 3.806 V |     10 us
+   tBBM    8 us -> 4.129 V |  80 mA |      0 us | 3.749 V |     15 us
+   tBBM   10 us -> 3.959 V |  71 mA |      0 us | 3.735 V |     19 us
+   tBBM   25 us -> 3.270 V |  14 mA |     15 us | 3.741 V |     41 us
+   tBBM   50 us -> 3.106 V |   1 mA |     42 us | 3.796 V |     77 us
+S4 (8 us = TPS2116-Datenblatt tSW bei 5 V): R kommt dazu: U8 waehlt VIN1 ab 40.87 ms (VBUS_R erreicht bei 1-ms-Rampe die Schwelle = PR1-Schwelle, Entwurf 7: ca. 4,3 V); R gezogen: VBUS_R-Netz an U8 faellt unter 0.95 V PR1 nach 0.06 ms
+S5 R gezogen (VSYS aus bis 160 ms, danach MCU schaltet ein): VAMP < 2,5 V nach 0.41 ms, VCHG < 3,0 V (Modul) nach 0.30 ms; ab VSYS-Einschalten steigt VAMP wieder bis 3.341 V (Mindestwert danach)
+S6 Akkubetrieb, kein USB (VSYS an): Voc | Iamp | VBAT | VSYS | VAMP | VAMP-Rest ueber 2,5 V (Verstaerker-Minimum) | LDO-Dropout-Abschaetzung (205 mV bei 200 mA, linear)
+   Voc 3.00  Iamp  4 mA  VBAT 2.993  VSYS 2.992  VAMP 2.784  Reserve 284 mV  V3V0 2.990
+   Voc 3.00  Iamp 15 mA  VBAT 2.990  VSYS 2.988  VAMP 2.741  Reserve 241 mV  V3V0 2.987
+   Voc 3.00  Iamp 40 mA  VBAT 2.982  VSYS 2.978  VAMP 2.701  Reserve 201 mV  V3V0 2.979
+   Voc 3.00  Iamp 80 mA  VBAT 2.970  VSYS 2.962  VAMP 2.661  Reserve 161 mV  V3V0 2.967
+   Voc 3.15  Iamp  4 mA  VBAT 3.143  VSYS 3.142  VAMP 2.934  Reserve 434 mV  V3V0 3.000
+   Voc 3.15  Iamp 15 mA  VBAT 3.140  VSYS 3.138  VAMP 2.891  Reserve 391 mV  V3V0 3.000
+   Voc 3.15  Iamp 40 mA  VBAT 3.132  VSYS 3.128  VAMP 2.851  Reserve 351 mV  V3V0 3.000
+   Voc 3.15  Iamp 80 mA  VBAT 3.120  VSYS 3.112  VAMP 2.811  Reserve 311 mV  V3V0 3.000
+   Voc 3.60  Iamp  4 mA  VBAT 3.593  VSYS 3.592  VAMP 3.384  Reserve 884 mV  V3V0 3.000
+   Voc 3.60  Iamp 15 mA  VBAT 3.590  VSYS 3.588  VAMP 3.341  Reserve 841 mV  V3V0 3.000
+   Voc 3.60  Iamp 40 mA  VBAT 3.582  VSYS 3.578  VAMP 3.301  Reserve 801 mV  V3V0 3.000
+   Voc 3.60  Iamp 80 mA  VBAT 3.570  VSYS 3.562  VAMP 3.261  Reserve 761 mV  V3V0 3.000
+   Voc 4.30  Iamp  4 mA  VBAT 4.293  VSYS 4.292  VAMP 4.084  Reserve 1584 mV  V3V0 3.000
+   Voc 4.30  Iamp 15 mA  VBAT 4.290  VSYS 4.288  VAMP 4.041  Reserve 1541 mV  V3V0 3.000
+   Voc 4.30  Iamp 40 mA  VBAT 4.282  VSYS 4.278  VAMP 4.001  Reserve 1501 mV  V3V0 3.000
+   Voc 4.30  Iamp 80 mA  VBAT 4.270  VSYS 4.262  VAMP 3.961  Reserve 1461 mV  V3V0 3.000
+   Voc 4.50  Iamp  4 mA  VBAT 4.493  VSYS 4.492  VAMP 4.284  Reserve 1784 mV  V3V0 3.000
+   Voc 4.50  Iamp 15 mA  VBAT 4.490  VSYS 4.488  VAMP 4.241  Reserve 1741 mV  V3V0 3.000
+   Voc 4.50  Iamp 40 mA  VBAT 4.482  VSYS 4.478  VAMP 4.201  Reserve 1701 mV  V3V0 3.000
+   Voc 4.50  Iamp 80 mA  VBAT 4.470  VSYS 4.462  VAMP 4.161  Reserve 1661 mV  V3V0 3.000
+S6b Leer (Voc 3,0), Modulspitze 150 mA + Verstaerker 40 mA + Rest: VBAT 2.930 V, VSYS 2.912 V (Modul-Pin 33), VAMP 2.634 V
+S9 kein USB, VSYS an: VAMP 4.041 V, Leck auf VBUS_R an J9 93.6 mV, VCHG 93.6 mV, Akkustrom ohne Last-Anteile (Leck D5 9.9 uA)
+S9 kein USB, VSYS aus: VAMP 0.000 V, Leck auf VBUS_R an J9 0.0 mV, VCHG 0.0 mV, Akkustrom ohne Last-Anteile (Leck D5 -0.0 uA)
+S7 Hotplug: Kontakt schliesst in 0,2 us auf 5,25 V (schlimmster Fall), TVS SMF5.0A als VBR 6,7 V / 0,12 Ohm. Spalten: Kabel L [uH], R [Ohm] -> Spitze J9 | VCHG (Modul: Standard-Max 5,75 V) | VAMP (TPA6130A2 abs. max 6,0 V) | U8-VIN1 (TPS2116 abs. max 6,0 V) | LADER_VIN
+  Entwurf 7 (Stecker rechts):
+   L 0.3  R 0.1 -> 5.45 | 4.94 | 4.96 | 5.63 | 5.63 V
+   L 0.3  R 0.2 -> 5.22 | 4.92 | 4.94 | 5.19 | 5.19 V
+   L 0.3  R 0.4 -> 5.20 | 4.90 | 4.92 | 5.17 | 5.16 V
+   L 1.0  R 0.1 -> 6.11 | 4.94 | 5.09 | 6.16 | 6.16 V
+   L 1.0  R 0.2 -> 5.54 | 4.92 | 4.94 | 5.57 | 5.56 V
+   L 1.0  R 0.4 -> 5.20 | 4.90 | 4.92 | 5.17 | 5.16 V
+   L 2.0  R 0.1 -> 6.58 | 4.94 | 5.72 | 6.59 | 6.59 V
+   L 2.0  R 0.2 -> 6.06 | 4.92 | 5.34 | 6.05 | 6.05 V
+   L 2.0  R 0.4 -> 5.34 | 4.90 | 4.93 | 5.33 | 5.33 V
+  Entwurf 7 Maximum ueber alle 9 Faelle: J9 6.58 | VCHG 4.94 | VAMP 5.72 | U8-VIN1 6.59 | LADER_VIN 6.59 V
+  Entwurf 6 (ohne Daempfung) (Stecker rechts):
+   L 0.3  R 0.1 -> 6.21 | 6.21 | 5.90 | 6.63 | 6.64 V
+   L 0.3  R 0.2 -> 5.73 | 5.73 | 5.42 | 5.83 | 5.83 V
+   L 0.3  R 0.4 -> 5.24 | 5.24 | 4.97 | 5.23 | 5.23 V
+   L 1.0  R 0.1 -> 6.92 | 6.92 | 6.64 | 7.19 | 7.20 V
+   L 1.0  R 0.2 -> 6.77 | 6.77 | 6.48 | 6.96 | 6.96 V
+   L 1.0  R 0.4 -> 5.95 | 5.95 | 5.66 | 6.02 | 6.02 V
+   L 2.0  R 0.1 -> 6.98 | 6.98 | 6.70 | 7.20 | 7.21 V
+   L 2.0  R 0.2 -> 6.88 | 6.88 | 6.60 | 7.07 | 7.07 V
+   L 2.0  R 0.4 -> 6.70 | 6.70 | 6.41 | 6.73 | 6.73 V
+  Entwurf 6 (ohne Daempfung) Maximum ueber alle 9 Faelle: J9 6.98 | VCHG 6.98 | VAMP 6.70 | U8-VIN1 7.20 | LADER_VIN 7.21 V
+  Stecker links (VBUS_L-Netz | LADER_VIN | U8-VIN2), Maximum ueber 9 Faelle:
+   Entwurf 7: VBUS_L 6.75 V | LADER_VIN 6.45 V
+   Entwurf 6 (ohne Daempfung): VBUS_L 7.48 V | LADER_VIN 7.10 V

@@ -1,0 +1,32 @@
+Ref     Seite Wert                   Mitte (X,Y)    Pad1 (X,Y)     Pin 1 im Viewer
+D2      oben  MHS110CRGBCT           ( 69.4,  5.9) ( 68.1,  5.7)  unten links
+D3      oben  SMF5.0A                ( 51.8, 12.0) ( 50.1, 12.0)  links
+D4      oben  B5819W                 ( 83.6, 80.0) ( 83.6, 78.3)  unten
+D5      oben  B5819W                 ( 90.4, 86.5) ( 88.7, 86.5)  links
+J2      oben  Akku 3×AAA             ( 86.2, 46.4) ( 89.1, 47.4)  oben rechts
+J3      oben  NTC                    ( 86.2, 58.4) ( 88.1, 58.9)  oben rechts
+J4      oben  Treiber R              ( 85.5, 67.9) ( 87.4, 68.4)  oben rechts
+J7      oben  Kabel L-R              ( 37.4,106.9) ( 40.4,104.8)  unten rechts
+J8      oben  U.FL (Option)          ( 84.8, 98.0) ( 84.2, 98.4)  oben links
+J9      oben  USB-C                  ( 51.4,  4.8) ( 48.2,  7.3)  oben links
+Q1      oben  2N7002                 ( 62.4, 13.4) ( 63.4, 12.4)  unten rechts
+Q2      oben  2N7002                 ( 66.4, 13.4) ( 67.4, 12.4)  unten rechts
+Q3      oben  2N7002                 ( 70.4, 13.4) ( 71.4, 12.4)  unten rechts
+Q4      oben  AO3401A                ( 94.6, 47.9) ( 95.8, 46.9)  unten rechts
+TP1     unten 3V0                    ( 56.3, 22.2) ( 56.3, 22.2)  Mitte
+TP10    unten RST                    ( 61.1,103.6) ( 61.1,103.6)  Mitte
+TP11    unten 3V3                    ( 66.0, 86.2) ( 66.0, 86.2)  Mitte
+TP12    unten TADC                   ( 56.3, 17.0) ( 56.3, 17.0)  Mitte
+TP2     unten GND                    ( 37.4,104.8) ( 37.4,104.8)  Mitte
+TP3     unten VBAT                   ( 95.0, 48.8) ( 95.0, 48.8)  Mitte
+TP4     unten VSYS                   ( 93.3, 70.5) ( 93.3, 70.5)  Mitte
+TP5     unten SWIO                   ( 50.3, 18.3) ( 50.3, 18.3)  Mitte
+TP6     unten TX                     ( 61.9,100.2) ( 61.9,100.2)  Mitte
+TP7     unten RX                     ( 61.5, 97.7) ( 61.5, 97.7)  Mitte
+TP8     unten CTS                    ( 62.2, 95.2) ( 62.2, 95.2)  Mitte
+TP9     unten RTS                    ( 56.9, 95.3) ( 56.9, 95.3)  Mitte
+U1      oben  FSC-BT1058             ( 70.0, 99.8) ( 69.3,110.1)  oben links
+U2      oben  TPA6130A2RTJR          ( 88.4, 79.9) ( 86.4, 80.9)  oben links
+U3      oben  CH32V003F4P6           ( 53.4, 19.9) ( 56.3, 17.0)  unten rechts
+U4      oben  TPS7A0230PDBVR         ( 43.4, 21.9) ( 44.5, 21.0)  unten rechts
+U6      oben  TPS22917DBVR           ( 92.4, 71.9) ( 93.3, 73.3)  oben rechts

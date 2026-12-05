@@ -1,0 +1,33 @@
+# Zwischenstände eines Neubaus (pcb/bauen.sh); die Fertigungsdaten in pcb/ausgabe/ gehören dagegen ins Repository
+pcb/zwischen/
+pcb/nutzen/
+
+# fremde Rohdaten (Bibliotheksdaten der Bauteilanbieter) – werden bei Bedarf lokal geladen
+# (pcb/werkzeuge/easyeda_import.py, Zwischenordner z. B. pcb/zwischen/easyeda/)
+pcb/zwischen/easyeda/
+
+# Router-Programm (Freerouting) – wird bei Bedarf selbst geladen
+pcb/werkzeuge/freerouting-*.jar
+
+# Python
+__pycache__/
+*.pyc
+
+# KiCad: lokale Einstellungen, Sperren, Sicherungen, Cache
+*.kicad_prl
+*.lck
+*-backups/
+_autosave-*
+\#auto_saved_files\#
+fp-info-cache
+
+# SolidCraft: Sicherungen und Sperrdateien
+*.sc.bak
+.~*.lock
+.~lock*
+
+# Sicherungen und Protokolle
+*.bak
+*.bak-*
+*.orig
+*.log

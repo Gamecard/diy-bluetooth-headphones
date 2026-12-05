@@ -1,0 +1,11 @@
+Ref     Seite Wert                   Mitte (X,Y)    Pad1 (X,Y)     Pin 1 im Viewer
+D1      oben  SMF5.0A                ( 44.4, 10.9) ( 44.4,  9.3)  unten
+J1      oben  USB-C                  ( 51.4,  4.8) ( 48.2,  7.3)  oben links
+J5      oben  Treiber L              ( 65.4, 25.4) ( 65.9, 23.5)  unten rechts
+J6      oben  Kabel L-R              ( 65.4,106.9) ( 68.4,104.8)  unten rechts
+TP13    unten VIN                    ( 52.1, 17.4) ( 52.1, 17.4)  Mitte
+TP14    unten GND                    ( 53.8, 11.9) ( 53.8, 11.9)  Mitte
+TP15    unten VBL                    ( 57.4, 16.9) ( 57.4, 16.9)  Mitte
+TP16    unten STAT                   ( 58.3, 14.4) ( 58.3, 14.4)  Mitte
+U5      oben  BQ25172DSGR            ( 53.4, 14.9) ( 52.5, 15.6)  oben links
+U8      oben  TPS2116DRLR            ( 50.4, 20.4) ( 49.6, 19.8)  unten links

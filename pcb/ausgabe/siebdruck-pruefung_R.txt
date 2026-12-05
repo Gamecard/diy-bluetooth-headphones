@@ -1,0 +1,44 @@
+OK     Testpad TP12 (TASTEN_ADC) beschriftet „TADC“
+OK     Testpad TP11 (BT_3V3) beschriftet „3V3“
+OK     Testpad TP6 (BT_TX) beschriftet „TX“
+OK     Testpad TP8 (BT_CTS) beschriftet „CTS“
+OK     Testpad TP9 (BT_RTS) beschriftet „RTS“
+OK     Testpad TP1 (3V0) beschriftet „3V0“
+OK     Testpad TP5 (SWIO) beschriftet „SWIO“
+OK     Testpad TP4 (VSYS) beschriftet „VSYS“
+OK     Testpad TP3 (VBAT) beschriftet „VBAT“
+OK     Testpad TP7 (BT_RX) beschriftet „RX“
+OK     Testpad TP2 (GND) beschriftet „GND“
+OK     Testpad TP10 (BT_RESET) beschriftet „RST“
+OK     Polungsmarke J3 (JLC_JST_SH_SM02B-SRSS-TB)
+OK     Polungsmarke U6 (JLC_SOT-23-6_TPS22917)
+OK     Polungsmarke D3 (JLC_D_SMF_SOD-123FL)
+OK     Polungsmarke J7 (JLC_JST_SH_SM07B-SRSS-TB)
+OK     Polungsmarke U1 (Feasycom_FSC-BT1058)
+OK     Polungsmarke D5 (JLC_D_SOD-123_B5819W)
+OK     Polungsmarke Q1 (JLC_SOT-23-3)
+OK     Polungsmarke U2 (JLC_WQFN-20_4x4_TPA6130A2)
+OK     Polungsmarke U3 (JLC_TSSOP-20_CH32V003)
+OK     Polungsmarke Q2 (JLC_SOT-23-3)
+OK     Polungsmarke J4 (JLC_JST_SH_SM02B-SRSS-TB)
+OK     Polungsmarke D4 (JLC_D_SOD-123_B5819W)
+OK     Polungsmarke Q3 (JLC_SOT-23-3)
+OK     Polungsmarke Q4 (JLC_SOT-23-3_AO3401A)
+OK     Polungsmarke U4 (JLC_SOT-23-5_TPS7A02)
+OK     Polungsmarke J2 (JLC_JST_PH_S2B-PH-SM4-TB)
+OK     Polungsmarke J8 (JLC_UFL_Hirose_U.FL-R-SMT-1)
+OK     Polungsmarke J9 (JLC_USB-C_HRO_TYPE-C-31-M-12)
+OK     Polungsmarke D2 (JLC_LED_RGB_MHS110CRGBCT_seitlich)
+OK     Siebdruck enthält „+“
+OK     Siebdruck enthält „−“
+OK     Siebdruck enthält „PLAY“
+OK     Siebdruck enthält „QUELLE“
+OK     Siebdruck enthält „PAIR“
+OK     Siebdruck enthält „AKKU“
+OK     Siebdruck enthält „NTC“
+OK     Siebdruck enthält „TR R“
+OK     Siebdruck enthält „KABEL L“
+OK     Siebdruck enthält „USB 5V“
+OK     Siebdruck enthält „Kopfhörer R · Entwurf 6“
+OK     Datum 01.12.2026 im Siebdruck
+OK     155 Texte auf KI-Verweise/persönliche Angaben geprüft (34 im Siebdruck)

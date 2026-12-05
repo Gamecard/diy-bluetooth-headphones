@@ -1,0 +1,2805 @@
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "10.0")
+(uuid "44efee1a-ff31-59b8-b819-6d470f6e6441")
+(paper "A3")
+(title_block (title "Kopfhörer-Platine L, linke Muschel (USB-C Reserve + NiMH-Lader BQ25172)") (date "2026-12-01") (rev "Entwurf 6 (Ringplatinen, 2 Lagen, USB-C rechts)") (comment 1 "Soll-Schaltung: SCHALTUNG.md; Werte-Herleitung: generator/kopfhoerer_pcb.py") (comment 2 "Platine L: Ladeteil, Kabel J6 zur Platine R") (comment 3 "Lötbrücken statt Stiftleisten; Testpads für Pogo-Pins"))
+(lib_symbols
+(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 22.225 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+			(at 0 19.685 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 3.81 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+			(at 3.81 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "usb universal serial bus type-C USB2.0"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "USB*C*Receptacle*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "USB_C_Receptacle_USB2.0_16P_0_0"
+			(rectangle
+				(start -0.254 -17.78)
+				(end 0.254 -16.764)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 10.16 15.494)
+				(end 9.144 14.986)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 10.16 10.414)
+				(end 9.144 9.906)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 10.16 7.874)
+				(end 9.144 7.366)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 10.16 2.794)
+				(end 9.144 2.286)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 10.16 0.254)
+				(end 9.144 -0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 10.16 -2.286)
+				(end 9.144 -2.794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 10.16 -4.826)
+				(end 9.144 -5.334)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 10.16 -12.446)
+				(end 9.144 -12.954)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 10.16 -14.986)
+				(end 9.144 -15.494)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "USB_C_Receptacle_USB2.0_16P_0_1"
+			(rectangle
+				(start -10.16 17.78)
+				(end 10.16 -17.78)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -8.89 -3.81) (xy -8.89 3.81)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -7.62 -3.81)
+				(end -6.35 3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(arc
+				(start -7.62 3.81)
+				(mid -6.985 4.4423)
+				(end -6.35 3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 3.81)
+				(mid -6.985 4.4423)
+				(end -6.35 3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(arc
+				(start -8.89 3.81)
+				(mid -6.985 5.7067)
+				(end -5.08 3.81)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -5.08 -3.81)
+				(mid -6.985 -5.7067)
+				(end -8.89 -3.81)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -6.35 -3.81)
+				(mid -6.985 -4.4423)
+				(end -7.62 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -6.35 -3.81)
+				(mid -6.985 -4.4423)
+				(end -7.62 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 3.81) (xy -5.08 -3.81)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -2.54 1.143)
+				(radius 0.635)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 4.318) (xy 0 6.858) (xy 1.27 4.318) (xy -1.27 4.318)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.032) (xy 2.54 0.508) (xy 2.54 1.778)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -3.302) (xy -2.54 -0.762) (xy -2.54 0.508)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -5.842) (xy 0 4.318)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -5.842)
+				(radius 1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.905 1.778)
+				(end 3.175 3.048)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "USB_C_Receptacle_USB2.0_16P_1_1"
+			(pin passive line
+				(at 0 -22.86 90)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.24 15.24 180)
+				(length 5.08)
+				(name "VBUS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 10.16 180)
+				(length 5.08)
+				(name "CC1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 -2.54 180)
+				(length 5.08)
+				(name "D+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 2.54 180)
+				(length 5.08)
+				(name "D-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 -12.7 180)
+				(length 5.08)
+				(name "SBU1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.24 15.24 180)
+				(length 5.08)
+				(hide yes)
+				(name "VBUS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -22.86 90)
+				(length 5.08)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -22.86 90)
+				(length 5.08)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.24 15.24 180)
+				(length 5.08)
+				(hide yes)
+				(name "VBUS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 7.62 180)
+				(length 5.08)
+				(name "CC2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 -5.08 180)
+				(length 5.08)
+				(name "D+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 0 180)
+				(length 5.08)
+				(name "D-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 -15.24 180)
+				(length 5.08)
+				(name "SBU2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.24 15.24 180)
+				(length 5.08)
+				(hide yes)
+				(name "VBUS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -22.86 90)
+				(length 5.08)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 -22.86 90)
+				(length 5.08)
+				(name "SHIELD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "SH"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:D_Zener"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Zener"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_Zener_0_1"
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Zener_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "kopfhoerer:TPS2116DRL" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 11.43 0) (effects (font (size 1.27 1.27))))
+(property "Value" "TPS2116DRL" (at 0 8.89 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-583-8" (at 0 -10.16 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2116.pdf" (at 0 -12.7 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "Leistungsumschalter 2:1 mit Prioritäts-/Handbetrieb, 1,6–5,5 V, Rückstromsperre, SOT-583 (DRL)" (at 0 -15.24 0) (hide yes) (effects (font (size 1.27 1.27))))
+(symbol "TPS2116DRL_0_1" (rectangle (start -7.62 7.62) (end 7.62 -7.62) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "TPS2116DRL_1_1"
+(pin power_in line (at -10.16 5.08 0) (length 2.54) (name "VIN1" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+(pin input line (at -10.16 2.54 0) (length 2.54) (name "MODE" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+(pin input line (at -10.16 0 0) (length 2.54) (name "PR1" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at -10.16 -5.08 0) (length 2.54) (name "VIN2" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+(pin passive line (at 10.16 2.54 180) (length 2.54) (name "VOUT" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+(pin passive line (at 10.16 0 180) (length 2.54) (name "VOUT" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+(pin open_collector line (at 10.16 -5.08 180) (length 2.54) (name "ST" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+)
+(embedded_fonts no)
+)
+(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "kopfhoerer:BQ25172DSG" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 16.51 0) (effects (font (size 1.27 1.27))))
+(property "Value" "BQ25172DSG" (at 0 13.97 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm" (at 0 -15.24 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "https://www.ti.com/lit/ds/symlink/bq25172.pdf" (at 0 -17.78 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Description" "800-mA-Linearlader für 1–6 NiMH-Zellen, WSON-8 (DSG), Pad 9 = EP" (at 0 -20.32 0) (hide yes) (effects (font (size 1.27 1.27))))
+(symbol "BQ25172DSG_0_1" (rectangle (start -10.16 12.7) (end 10.16 -12.7) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "BQ25172DSG_1_1"
+(pin power_in line (at -12.7 5.08 0) (length 2.54) (name "IN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -12.7 0 0) (length 2.54) (name "TS" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -12.7 -2.54 0) (length 2.54) (name "ISET" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -12.7 -5.08 0) (length 2.54) (name "VSET" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -12.7 -7.62 0) (length 2.54) (name "TMR" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+(pin power_out line (at 12.7 5.08 180) (length 2.54) (name "OUT" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
+(pin open_collector line (at 12.7 0 180) (length 2.54) (name "STAT" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at -1.27 -15.24 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+(pin passive line (at 1.27 -15.24 90) (length 2.54) (name "EP" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))
+)
+(embedded_fonts no)
+)
+(symbol "Jumper:SolderJumper_2_Open"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "JP"
+			(at 0 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "solder jumper SPST"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SolderJumper*Open*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SolderJumper_2_Open_0_1"
+			(polyline
+				(pts
+					(xy -0.254 1.016) (xy -0.254 -1.016)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -0.254 -1.016)
+				(mid -1.2656 0)
+				(end -0.254 1.016)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(arc
+				(start 0.254 1.016)
+				(mid 1.2656 0)
+				(end 0.254 -1.016)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 1.016) (xy 0.254 -1.016)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SolderJumper_2_Open_1_1"
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 3.81)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Generic:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Generic:Conn_01x07"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x07"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x07_1_1"
+			(rectangle
+				(start -1.27 8.89)
+				(end 1.27 -8.89)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 7.747)
+				(end 0 7.493)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.493)
+				(end 0 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 7.62 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -7.62 0)
+				(length 3.81)
+				(name "Pin_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
+(wire (pts (xy 30.48 119.38) (xy 30.48 121.92)) (stroke (width 0) (type default)) (uuid "fa7e7ed5-0ae3-58d3-8167-6f548b07e9e4"))
+(global_label "GND" (shape passive) (at 30.48 121.92 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e9827f75-7770-5588-9a01-629bc377849c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 30.48 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 45.72 81.28) (xy 48.26 81.28)) (stroke (width 0) (type default)) (uuid "9311dccc-0c08-59fd-a8d7-87e2ca9b8ad2"))
+(global_label "VBUS_L" (shape passive) (at 48.26 81.28 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b0412d98-e974-53ab-bcae-50c3f372b92e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.26 81.28 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 45.72 86.36) (xy 48.26 86.36)) (stroke (width 0) (type default)) (uuid "e21567a7-f66c-5569-9f38-5ecb59ec532e"))
+(global_label "CC1" (shape passive) (at 48.26 86.36 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4cf90aeb-522e-5cf0-b5dd-05ee191b2c74") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.26 86.36 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(no_connect (at 45.72 99.06) (uuid "3d3b82db-e549-5aee-83b5-6ff2f4d5cc30"))
+(no_connect (at 45.72 93.98) (uuid "bc5c14a2-b7d8-52ea-9c2b-0bf6841cedbf"))
+(no_connect (at 45.72 109.22) (uuid "b7675026-bea0-5259-a18e-38ff46b9148b"))
+(wire (pts (xy 45.72 81.28) (xy 48.26 81.28)) (stroke (width 0) (type default)) (uuid "9311dccc-0c08-59fd-a8d7-87e2ca9b8ad2"))
+(global_label "VBUS_L" (shape passive) (at 48.26 81.28 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b0412d98-e974-53ab-bcae-50c3f372b92e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.26 81.28 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 30.48 119.38) (xy 30.48 121.92)) (stroke (width 0) (type default)) (uuid "fa7e7ed5-0ae3-58d3-8167-6f548b07e9e4"))
+(global_label "GND" (shape passive) (at 30.48 121.92 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e9827f75-7770-5588-9a01-629bc377849c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 30.48 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 30.48 119.38) (xy 30.48 121.92)) (stroke (width 0) (type default)) (uuid "fa7e7ed5-0ae3-58d3-8167-6f548b07e9e4"))
+(global_label "GND" (shape passive) (at 30.48 121.92 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e9827f75-7770-5588-9a01-629bc377849c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 30.48 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 45.72 81.28) (xy 48.26 81.28)) (stroke (width 0) (type default)) (uuid "9311dccc-0c08-59fd-a8d7-87e2ca9b8ad2"))
+(global_label "VBUS_L" (shape passive) (at 48.26 81.28 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b0412d98-e974-53ab-bcae-50c3f372b92e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.26 81.28 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 45.72 88.9) (xy 48.26 88.9)) (stroke (width 0) (type default)) (uuid "99692e63-7db6-5628-94eb-107e81fb21be"))
+(global_label "CC2" (shape passive) (at 48.26 88.9 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1b4bfb78-75cb-518f-bf5d-8e291afbce35") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.26 88.9 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(no_connect (at 45.72 101.6) (uuid "8b0f2106-5468-5dbc-a68d-565a523ec9b4"))
+(no_connect (at 45.72 96.52) (uuid "beb5da4c-4fc5-54e1-9c77-58d293ea7b0f"))
+(no_connect (at 45.72 111.76) (uuid "493d5ba0-9773-5838-9592-165d4102f816"))
+(wire (pts (xy 45.72 81.28) (xy 48.26 81.28)) (stroke (width 0) (type default)) (uuid "9311dccc-0c08-59fd-a8d7-87e2ca9b8ad2"))
+(global_label "VBUS_L" (shape passive) (at 48.26 81.28 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b0412d98-e974-53ab-bcae-50c3f372b92e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.26 81.28 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 30.48 119.38) (xy 30.48 121.92)) (stroke (width 0) (type default)) (uuid "fa7e7ed5-0ae3-58d3-8167-6f548b07e9e4"))
+(global_label "GND" (shape passive) (at 30.48 121.92 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e9827f75-7770-5588-9a01-629bc377849c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 30.48 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 22.86 119.38) (xy 22.86 121.92)) (stroke (width 0) (type default)) (uuid "e9b0dca9-1274-5907-8328-ca20af0b70a6"))
+(global_label "GND" (shape passive) (at 22.86 121.92 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f6e136f8-4655-54cf-86b1-eb6d6608fb1e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 22.86 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 66.04 90.17) (xy 66.04 87.63)) (stroke (width 0) (type default)) (uuid "70a085b0-9d97-5155-8b45-a22b208c9b62"))
+(global_label "CC1" (shape passive) (at 66.04 87.63 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "21cfe4a0-bf78-580c-ba35-4c2edc2a90df") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 66.04 87.63 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 66.04 97.79) (xy 66.04 100.33)) (stroke (width 0) (type default)) (uuid "00725b9b-261b-5e17-95fa-2f2b3880063c"))
+(global_label "GND" (shape passive) (at 66.04 100.33 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "df211e56-81bd-5c78-86c8-ed6344367040") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 66.04 100.33 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 73.66 90.17) (xy 73.66 87.63)) (stroke (width 0) (type default)) (uuid "8a6f9dcd-4d0c-5590-adf0-1070e080be0a"))
+(global_label "CC2" (shape passive) (at 73.66 87.63 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7e2962ed-0690-59b0-8a73-fd91f96bab53") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 73.66 87.63 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 73.66 97.79) (xy 73.66 100.33)) (stroke (width 0) (type default)) (uuid "f13bb81c-7b83-53b2-92ce-872c45bf83a2"))
+(global_label "GND" (shape passive) (at 73.66 100.33 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e98f841a-3244-5453-8d12-bef78a7ca2dd") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 73.66 100.33 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 92.71 81.28) (xy 90.17 81.28)) (stroke (width 0) (type default)) (uuid "5b734813-d892-5b63-9e09-af4262d70fe2"))
+(global_label "VBUS_L" (shape passive) (at 90.17 81.28 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "3bbaefbc-dbdf-59da-980c-4381c76c4d36") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 90.17 81.28 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 100.33 81.28) (xy 102.87 81.28)) (stroke (width 0) (type default)) (uuid "65cddef8-657e-516a-9fa4-ff8b051de829"))
+(global_label "GND" (shape passive) (at 102.87 81.28 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2246e177-c9dd-5daa-bcb7-109a222c765a") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 102.87 81.28 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 137.16 157.48) (xy 137.16 160.02)) (stroke (width 0) (type default)) (uuid "07765a54-5f3b-56f1-b36c-972b1effb352"))
+(global_label "GND" (shape passive) (at 137.16 160.02 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "02e6f19b-4ec5-5a93-9623-c41455246f02") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 137.16 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 144.78 157.48) (xy 144.78 160.02)) (stroke (width 0) (type default)) (uuid "7bb79c4b-d9b5-5eba-81b9-9930afd315b2"))
+(global_label "VBUS_L" (shape passive) (at 144.78 160.02 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "61d16b98-99a8-598f-93fe-4ebdb1853a1b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 144.78 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 152.4 157.48) (xy 152.4 160.02)) (stroke (width 0) (type default)) (uuid "bafaa606-ac7b-5d0b-a6dc-267486020c1f"))
+(global_label "LADER_VIN" (shape passive) (at 152.4 160.02 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0dbae855-0f63-577e-b8d1-04224c58d95b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 152.4 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 160.02 157.48) (xy 160.02 160.02)) (stroke (width 0) (type default)) (uuid "0de8d470-f386-5e11-8bce-e3045aa499a7"))
+(global_label "VBUS_R" (shape passive) (at 160.02 160.02 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "dacc0321-9c4d-598f-a9a6-461cf65e5c6c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 160.02 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 129.54 81.28) (xy 127 81.28)) (stroke (width 0) (type default)) (uuid "aeefa2d5-c12a-56a0-9218-b0d4a25a87c4"))
+(global_label "VBUS_R" (shape passive) (at 127 81.28 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "dc9ee22c-eddd-54c7-8974-b9ef6803ece7") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 127 81.28 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 129.54 83.82) (xy 127 83.82)) (stroke (width 0) (type default)) (uuid "8e8aa888-ca2b-52d1-9bc0-f297f1228616"))
+(global_label "VBUS_R" (shape passive) (at 127 83.82 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8ae46de8-1036-5489-a373-8d936e0d785f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 127 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 129.54 86.36) (xy 127 86.36)) (stroke (width 0) (type default)) (uuid "17fa0035-24a5-526c-8e5c-65416a77d8c9"))
+(global_label "UM_PR1" (shape passive) (at 127 86.36 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "1b775686-ff5e-535e-8bc8-c89b762ea673") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 127 86.36 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 129.54 91.44) (xy 127 91.44)) (stroke (width 0) (type default)) (uuid "e4c7e746-df45-50aa-a1bd-3609065ebdc6"))
+(global_label "VBUS_L" (shape passive) (at 127 91.44 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5bc3f1c4-c1a2-585b-916c-b1123a4e0333") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 127 91.44 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 149.86 83.82) (xy 152.4 83.82)) (stroke (width 0) (type default)) (uuid "ee953ba0-21d4-56fc-af05-a76e908f6e88"))
+(global_label "LADER_VIN" (shape passive) (at 152.4 83.82 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "778946eb-84bb-5fef-998a-1387f1992069") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 152.4 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 149.86 86.36) (xy 152.4 86.36)) (stroke (width 0) (type default)) (uuid "61b1e20a-7a62-5842-9a21-e0e2e07d5ef2"))
+(global_label "LADER_VIN" (shape passive) (at 152.4 86.36 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "72b6e335-6c43-556e-ba57-3769ef8da6b0") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 152.4 86.36 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(no_connect (at 149.86 91.44) (uuid "abf22a48-0b47-56df-b84c-fe7485bd4a62"))
+(text "ST offen (nicht benötigt)" (exclude_from_sim no) (at 152.4 92.04 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "8f9d7511-1bad-51a9-902b-5fac5f4bcebf"))
+(wire (pts (xy 139.7 96.52) (xy 139.7 99.06)) (stroke (width 0) (type default)) (uuid "7cc11460-c9fc-5b58-bc31-4465922b6dcf"))
+(global_label "GND" (shape passive) (at 139.7 99.06 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "84e75508-9dea-54bf-9dcd-8674d4a59eec") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 139.7 99.06 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 172.72 92.71) (xy 172.72 90.17)) (stroke (width 0) (type default)) (uuid "f898e4bb-9a02-555b-ae2e-37dcdffe3838"))
+(global_label "VBUS_R" (shape passive) (at 172.72 90.17 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "77215223-cf26-5feb-9969-3f3cb54d22c3") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 172.72 90.17 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 172.72 100.33) (xy 172.72 102.87)) (stroke (width 0) (type default)) (uuid "1206ac98-cf5b-59b6-b532-18b7753d593e"))
+(global_label "UM_PR1" (shape passive) (at 172.72 102.87 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ea2105a6-a31c-544a-81c5-60f42b801169") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 172.72 102.87 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 180.34 92.71) (xy 180.34 90.17)) (stroke (width 0) (type default)) (uuid "b712b76e-4131-5a0c-9543-ee711c3832a6"))
+(global_label "UM_PR1" (shape passive) (at 180.34 90.17 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1abe905c-5301-5e7c-a4cc-22908f18a5c1") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 180.34 90.17 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 180.34 100.33) (xy 180.34 102.87)) (stroke (width 0) (type default)) (uuid "8d8a307e-28c8-5e73-b680-2106bb627913"))
+(global_label "GND" (shape passive) (at 180.34 102.87 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "47c6f9d2-0b8c-50f9-9cfc-01a9a5756c88") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 180.34 102.87 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 187.96 92.71) (xy 187.96 90.17)) (stroke (width 0) (type default)) (uuid "88104218-96ac-58e9-ae49-6a3d4c841cb4"))
+(global_label "VBUS_R" (shape passive) (at 187.96 90.17 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1f6daef8-e772-5ee6-8043-92a15241d8af") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 187.96 90.17 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 187.96 100.33) (xy 187.96 102.87)) (stroke (width 0) (type default)) (uuid "08075c6c-8cdc-5acc-85e4-96a45e367a4b"))
+(global_label "GND" (shape passive) (at 187.96 102.87 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "bea3d0bd-7106-57e7-9cd1-d2ff8bab92b1") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 187.96 102.87 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 195.58 92.71) (xy 195.58 90.17)) (stroke (width 0) (type default)) (uuid "0a5e76b3-65bd-5e49-b970-dd19aefe5d68"))
+(global_label "VBUS_L" (shape passive) (at 195.58 90.17 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b93f8e91-080b-5e2a-8a8f-77662cdffeda") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 90.17 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 195.58 100.33) (xy 195.58 102.87)) (stroke (width 0) (type default)) (uuid "7074272a-1601-511b-bc17-0e8509d34208"))
+(global_label "GND" (shape passive) (at 195.58 102.87 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6236e70f-7fb2-52dd-aa46-d8dbe9f2b837") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 102.87 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 203.2 92.71) (xy 203.2 90.17)) (stroke (width 0) (type default)) (uuid "fffa9a81-ff6a-574d-95ea-207848126ef6"))
+(global_label "VBUS_L" (shape passive) (at 203.2 90.17 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "572579c3-b2a0-5743-9387-8ad8ae428c75") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 203.2 90.17 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 203.2 100.33) (xy 203.2 102.87)) (stroke (width 0) (type default)) (uuid "b826f87c-758c-5fdf-a511-1e8ee4ab7cbc"))
+(global_label "GND" (shape passive) (at 203.2 102.87 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0844a315-e9de-5d0e-90eb-1af8809726df") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 203.2 102.87 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 210.82 92.71) (xy 210.82 90.17)) (stroke (width 0) (type default)) (uuid "c708344f-34e1-5601-ab60-42fc74ce2f95"))
+(global_label "VBUS_L" (shape passive) (at 210.82 90.17 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "93bae214-848c-50ee-b495-857f4a839ba2") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 210.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 210.82 100.33) (xy 210.82 102.87)) (stroke (width 0) (type default)) (uuid "d32348fc-b862-5ee6-81f0-ea77f22cb69b"))
+(global_label "DAEMPF_L" (shape passive) (at 210.82 102.87 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "03721564-f293-5e69-9fe2-633b732c0028") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 210.82 102.87 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 218.44 95.25) (xy 218.44 92.71)) (stroke (width 0) (type default)) (uuid "e7bdad42-36fd-5c6f-bf64-9b2b846a30c5"))
+(global_label "DAEMPF_L" (shape passive) (at 218.44 92.71 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8ebed56a-52fd-5095-9086-651b0c49952a") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 218.44 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 218.44 102.87) (xy 218.44 105.41)) (stroke (width 0) (type default)) (uuid "91605221-0134-57cc-ab75-21ca10f2209e"))
+(global_label "GND" (shape passive) (at 218.44 105.41 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d9c94611-062b-518b-8642-5aca2070af57") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 218.44 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 256.54 81.28) (xy 254 81.28)) (stroke (width 0) (type default)) (uuid "8d4d11f6-47f7-59f5-a510-c8d83661027a"))
+(global_label "LADER_VIN" (shape passive) (at 254 81.28 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e9d110cb-b7dc-5e76-b370-c3fcd6bba2f3") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 254 81.28 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 256.54 86.36) (xy 254 86.36)) (stroke (width 0) (type default)) (uuid "f42dd157-955d-5497-9f72-2b24811ee198"))
+(global_label "LADER_TS" (shape passive) (at 254 86.36 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f29ab845-fdee-5b07-a262-4fcdd9bee649") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 254 86.36 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 256.54 88.9) (xy 254 88.9)) (stroke (width 0) (type default)) (uuid "571b750a-400b-55c6-8f59-e0d17cae5710"))
+(global_label "LADER_ISET" (shape passive) (at 254 88.9 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "fb89115c-28d2-5c00-9008-3b5918757852") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 254 88.9 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 256.54 91.44) (xy 254 91.44)) (stroke (width 0) (type default)) (uuid "567ee8e1-40a0-524c-bf7f-c2facf8d10d7"))
+(global_label "LADER_VSET" (shape passive) (at 254 91.44 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7af27430-2cd6-51e8-919e-4b897159a3cd") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 254 91.44 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 256.54 93.98) (xy 254 93.98)) (stroke (width 0) (type default)) (uuid "138a0cdf-dbe3-5392-884e-822d57272330"))
+(global_label "LADER_TMR" (shape passive) (at 254 93.98 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "bef35165-020a-584f-8bea-475af89574df") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 254 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 281.94 81.28) (xy 284.48 81.28)) (stroke (width 0) (type default)) (uuid "1d513286-1d97-5bb8-965d-1dab371631ab"))
+(global_label "VBAT_LADE" (shape passive) (at 284.48 81.28 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ceb26b2e-0191-5c30-bc6d-198a9bca95b8") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 284.48 81.28 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 281.94 86.36) (xy 284.48 86.36)) (stroke (width 0) (type default)) (uuid "fe8c9996-5590-5062-b135-e0e47d8fbc83"))
+(global_label "LADER_STAT" (shape passive) (at 284.48 86.36 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d972cd8c-9be0-566a-a243-790fe7dbdf2c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 284.48 86.36 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 267.97 101.6) (xy 267.97 104.14)) (stroke (width 0) (type default)) (uuid "e694bd51-0abc-56de-a7e5-591f99e8e603"))
+(global_label "GND" (shape passive) (at 267.97 104.14 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "62e59093-9312-54a7-bb95-4cfc9c319394") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 267.97 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 270.51 101.6) (xy 270.51 104.14)) (stroke (width 0) (type default)) (uuid "6b71c49d-676a-5ef4-a98b-e9710508c088"))
+(global_label "GND" (shape passive) (at 270.51 104.14 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a78382e6-92d2-5787-9f9b-c24ff218f0d1") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 270.51 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 304.8 95.25) (xy 304.8 92.71)) (stroke (width 0) (type default)) (uuid "7ddf18fc-c5e5-5228-8e07-c0546b35e994"))
+(global_label "LADER_VIN" (shape passive) (at 304.8 92.71 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a4eae589-7bce-5537-bbb5-21145296e080") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 304.8 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 304.8 102.87) (xy 304.8 105.41)) (stroke (width 0) (type default)) (uuid "3fcf1f72-9f6b-559a-929c-e1d19834e4e7"))
+(global_label "GND" (shape passive) (at 304.8 105.41 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "dadbf2f7-8fd6-5ff3-81ac-ab03bee5690e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 304.8 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 312.42 95.25) (xy 312.42 92.71)) (stroke (width 0) (type default)) (uuid "b1445274-ea8c-5127-b4a0-de2f2080224d"))
+(global_label "VBAT_LADE" (shape passive) (at 312.42 92.71 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "154b5458-c909-5c97-929c-94b199efb6e3") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 312.42 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 312.42 102.87) (xy 312.42 105.41)) (stroke (width 0) (type default)) (uuid "f473904f-29c8-5c80-afe4-d0304dc7f59a"))
+(global_label "GND" (shape passive) (at 312.42 105.41 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "20c4a802-eba0-5c17-aaaf-61b80d10faf9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 312.42 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 320.04 97.79) (xy 320.04 95.25)) (stroke (width 0) (type default)) (uuid "f1394ca5-ee88-57d5-a95f-19adb5d9a637"))
+(global_label "LADER_ISET" (shape passive) (at 320.04 95.25 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3fdbb9d7-8a51-58ec-bc20-39f6189859f7") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 320.04 95.25 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 320.04 105.41) (xy 320.04 107.95)) (stroke (width 0) (type default)) (uuid "86a73838-38f0-53ec-a8fb-03f74c3a0cce"))
+(global_label "GND" (shape passive) (at 320.04 107.95 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "89c37285-36d7-5704-a607-631d70f2e3d2") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 320.04 107.95 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 327.66 97.79) (xy 327.66 95.25)) (stroke (width 0) (type default)) (uuid "82361014-1474-575b-8441-3cbaf8106d0a"))
+(global_label "LADER_VSET" (shape passive) (at 327.66 95.25 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d3074f25-9136-5fa8-aaac-bf1ffeab9db0") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 327.66 95.25 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 327.66 105.41) (xy 327.66 107.95)) (stroke (width 0) (type default)) (uuid "9306cf7d-b394-50fc-8e48-d6fa069a18e0"))
+(global_label "GND" (shape passive) (at 327.66 107.95 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "cab551c7-33d4-50da-b33b-a2c529ca9dc8") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 327.66 107.95 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 335.28 95.25) (xy 335.28 92.71)) (stroke (width 0) (type default)) (uuid "1dde15f5-f99f-5736-9fbf-4e4daa79ab6b"))
+(global_label "LADER_TMR" (shape passive) (at 335.28 92.71 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "eb110b3a-1f53-5731-b63f-5a746740ed61") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 335.28 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 335.28 102.87) (xy 335.28 105.41)) (stroke (width 0) (type default)) (uuid "91a750af-9483-5394-96bb-8e1f3fe84d7e"))
+(global_label "GND" (shape passive) (at 335.28 105.41 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "728f00d1-a0b5-5cab-acb9-59c6d996a554") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 335.28 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 355.6 81.28) (xy 353.06 81.28)) (stroke (width 0) (type default)) (uuid "a00d56f6-f224-5f4c-9709-8602cce594a6"))
+(global_label "LADER_TS" (shape passive) (at 353.06 81.28 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "2a4a829d-eece-5540-a660-335497dd3470") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 353.06 81.28 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 365.76 81.28) (xy 368.3 81.28)) (stroke (width 0) (type default)) (uuid "5e207d4f-7424-5cb0-a95b-edfccb45375d"))
+(global_label "TS_ERSATZ" (shape passive) (at 368.3 81.28 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3ff28bf1-7451-527c-bc85-119649cbd9cb") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 368.3 81.28 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 388.62 95.25) (xy 388.62 92.71)) (stroke (width 0) (type default)) (uuid "8efa99bb-4870-571e-ae0b-43a9e7a267a4"))
+(global_label "TS_ERSATZ" (shape passive) (at 388.62 92.71 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6afdbb0c-6150-528d-a114-495fa894d57d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 388.62 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 388.62 102.87) (xy 388.62 105.41)) (stroke (width 0) (type default)) (uuid "59bedd06-db64-597e-8d5f-edf197ecadca"))
+(global_label "GND" (shape passive) (at 388.62 105.41 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c0cc625e-3fc0-524e-a697-5ec704bd0e5c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 388.62 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 35.56 157.48) (xy 33.02 157.48)) (stroke (width 0) (type default)) (uuid "6536ba1d-4dcd-5276-a020-322bc57055d0"))
+(global_label "HP_L" (shape passive) (at 33.02 157.48 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "bd332980-4e3f-58ef-af56-fc0821c0417c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 157.48 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 35.56 160.02) (xy 33.02 160.02)) (stroke (width 0) (type default)) (uuid "810d4055-c162-5aa8-8e13-b5558f784957"))
+(global_label "HP_GND" (shape passive) (at 33.02 160.02 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4fb96783-d112-5c3a-bbb2-f0f164433caa") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 63.5 157.48) (xy 60.96 157.48)) (stroke (width 0) (type default)) (uuid "ba024d00-7cfd-5892-b205-1b1e2a9c4388"))
+(global_label "HP_L" (shape passive) (at 60.96 157.48 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "25b4fd2f-1688-5109-a894-27b94b032fbe") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 60.96 157.48 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 63.5 160.02) (xy 60.96 160.02)) (stroke (width 0) (type default)) (uuid "13d93bcc-b665-59b7-a1e5-10e717ee31eb"))
+(global_label "HP_GND" (shape passive) (at 60.96 160.02 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5a3f8152-0949-5afc-87bc-65315aa25a0e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 60.96 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 63.5 162.56) (xy 60.96 162.56)) (stroke (width 0) (type default)) (uuid "7e5cf7d0-5d03-5e8e-b123-b55bac4a9748"))
+(global_label "VBAT_LADE" (shape passive) (at 60.96 162.56 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "1872729a-77c6-5d30-9b3e-c432253b4f21") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 60.96 162.56 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 63.5 165.1) (xy 60.96 165.1)) (stroke (width 0) (type default)) (uuid "20c788f8-5dda-59f5-a92b-55c331278302"))
+(global_label "GND" (shape passive) (at 60.96 165.1 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7f74aa9e-5240-5412-af81-b40d1d7cf461") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 60.96 165.1 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 63.5 167.64) (xy 60.96 167.64)) (stroke (width 0) (type default)) (uuid "aac2e3fd-83ba-5e55-a937-011fc1363ca5"))
+(global_label "LADER_TS" (shape passive) (at 60.96 167.64 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6999fe08-f7f5-5e79-b61b-bb3e52a963f2") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 60.96 167.64 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 63.5 170.18) (xy 60.96 170.18)) (stroke (width 0) (type default)) (uuid "38d1037b-3a30-5464-becb-131a76d7f194"))
+(global_label "LADER_STAT" (shape passive) (at 60.96 170.18 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c4473a5f-e768-5025-af62-a394fb1c0d26") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 60.96 170.18 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 63.5 172.72) (xy 60.96 172.72)) (stroke (width 0) (type default)) (uuid "6d9ba130-13d9-59f8-a00e-a596cde70115"))
+(global_label "VBUS_R" (shape passive) (at 60.96 172.72 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8a2187a0-fa36-5ba8-8b40-7f6b444a1953") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 60.96 172.72 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 91.44 157.48) (xy 91.44 160.02)) (stroke (width 0) (type default)) (uuid "9e2c6f4a-83f6-5b0c-a78d-8fa4fa417972"))
+(global_label "LADER_VIN" (shape passive) (at 91.44 160.02 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "99362995-8419-54bc-aabd-90d3d744ab1b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 91.44 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 99.06 157.48) (xy 99.06 160.02)) (stroke (width 0) (type default)) (uuid "817d716a-6ac1-51dd-9a40-b1f7803c74df"))
+(global_label "GND" (shape passive) (at 99.06 160.02 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4ee13549-de7d-508b-af2d-62e4bf90aaff") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 99.06 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 106.68 157.48) (xy 106.68 160.02)) (stroke (width 0) (type default)) (uuid "149f86e5-a605-5ccf-b57e-9aabda1fb626"))
+(global_label "VBAT_LADE" (shape passive) (at 106.68 160.02 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6b41f465-eec8-5061-b2bd-186de9924b08") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 106.68 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(wire (pts (xy 114.3 157.48) (xy 114.3 160.02)) (stroke (width 0) (type default)) (uuid "1a68a399-194c-53f1-810f-da4ca55730b7"))
+(global_label "LADER_STAT" (shape passive) (at 114.3 160.02 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "503a734a-367e-5d79-8c7f-8ccb96035746") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 114.3 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(text "USB-C (nur Senke): R = J9 Laden + USB-Audio, TVS D3, CC R40/R41; L = J1 nur Laden (Reserve), TVS D1" (exclude_from_sim no) (at 20.32 66.04 0) (effects (font (size 2.0 2.0) (bold yes)) (justify left bottom)) (uuid "7411ab78-8a32-5414-b1b8-99617c3ce538"))
+(text "U5 – NiMH-Lader BQ25172 (3 Zellen, 80 mA, 16 h), Ausgang VBAT_LADE über das Kabel nach R" (exclude_from_sim no) (at 236.5 66.04 0) (effects (font (size 2.0 2.0) (bold yes)) (justify left bottom)) (uuid "29b61db2-98f9-5395-977a-554c40f2fd74"))
+(text "Kabel L <-> R durch den Bügel (JST SH 7-pol., Pin 1 = Pin 1)" (exclude_from_sim no) (at 20.32 142.24 0) (effects (font (size 2.0 2.0) (bold yes)) (justify left bottom)) (uuid "78b3decd-e3ad-5892-a3ef-a82ef73a0945"))
+(text "Testpads (Unterseite, Pogo-Pins)" (exclude_from_sim no) (at 88.24 142.24 0) (effects (font (size 2.0 2.0) (bold yes)) (justify left bottom)) (uuid "8f03f277-e478-52ab-8232-1d40a3ace71d"))
+(text "ERC-Markierungen" (exclude_from_sim no) (at 133.96 142.24 0) (effects (font (size 2.0 2.0) (bold yes)) (justify left bottom)) (uuid "7fe60469-474f-5cab-973e-33b0eb76e25c"))
+(text "Kopfhörer-Platine L, linke Muschel (USB-C Reserve + NiMH-Lader BQ25172) – Entwurf 6 (Ringplatinen, 2 Lagen, USB-C rechts), 01.12.2026" (exclude_from_sim no) (at 20.32 22.86 0) (effects (font (size 4.0 4.0) (bold yes)) (justify left bottom)) (uuid "448cbcc0-b60c-53ad-879d-f4ff838d0790"))
+(text "Platine L (linke Muschel). Gegenstück: Platine R (Hauptteil). Kabel J6 (Pin = Netz auf L/R): 1 HP_L · 2 HP_GND · 3 VBAT_LADE/VBAT · 4 GND · 5 LADER_TS · 6 LADER_STAT · 7 VBUS_R\nNetze: VBUS_L (USB 5 V links) · VBUS_R (rechte Buchse, Kabel Ader 7) · LADER_VIN (Lader-Eingang, Umschalter U8 TPS2116: Vorrang VBUS_R, sonst VBUS_L, mit Rückstromsperre) · UM_PR1 (PR1-Teiler R43/R44, Schwelle VBUS_R ≈ 4 V) · VBAT_LADE (Lader-Ausgang, über das Kabel an VBAT hinter dem Verpolschutz auf R) · HP_L/HP_GND (vom Verstärker auf R zum Treiber L, HP_GND hier NICHT an GND)\nUSB-C links nur zum Laden (Reserve, D+/D− offen). Lötbrücke LB7 werkseitig OFFEN (TS-Ersatz nur ohne NTC schließen). STAT-Pull-up sitzt auf R (R6 an 3V0)." (exclude_from_sim no) (at 20.32 30.48 0) (effects (font (size 1.6 1.6)) (justify left top)) (uuid "306ba0be-2ed8-57e4-bbab-b2d9338db8dc"))
+(symbol (lib_id "Connector:USB_C_Receptacle_USB2.0_16P") (at 30.48 96.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8c2596ba-87a7-518e-b5e8-617754d5f7d4")
+(property "Reference" "J1" (at 30.48 74.29 0) (effects (font (size 1.27 1.27))))
+(property "Value" "USB-C" (at 30.48 76.83 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "kopfhoerer:JLC_USB-C_HRO_TYPE-C-31-M-12" (at 30.48 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 30.48 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "USB-C links (Reserve, nur Laden; D+/D− offen)" (at 30.48 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C165948" (at 30.48 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 30.48 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "TYPE-C-31-M-12" (at 30.48 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "HRO" (at 30.48 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "USB-C-Buchse liegend, nur Senke 5 V" (at 30.48 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 30.48 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 30.48 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "A1" (uuid "658730ce-da66-5b37-aee0-ae9fff4665a5"))
+(pin "A4" (uuid "f6bb556d-9f75-5ba0-8fff-517642abb039"))
+(pin "A5" (uuid "1fb66764-2560-5b8f-9d64-7a0639af5ba6"))
+(pin "A6" (uuid "e81bc77e-16cc-5a4b-b05f-9cf7c3b07261"))
+(pin "A7" (uuid "c0e4d69e-38f5-5688-b7d5-d3e98d3a4aa4"))
+(pin "A8" (uuid "822a224a-07a6-5865-9a25-b7dfd0ed6a16"))
+(pin "A9" (uuid "3edac921-0128-541a-b211-fc3bd61cb82c"))
+(pin "B1" (uuid "98badd22-3723-5f9e-a97b-bb864c18f348"))
+(pin "B4" (uuid "4978b6cb-4b66-5241-a47b-87d9c91e7912"))
+(pin "B5" (uuid "a6b707a2-739a-5d6d-b182-87a5015778ea"))
+(pin "B6" (uuid "cc160ab2-64b9-542a-99b6-8b7107362008"))
+(pin "B7" (uuid "3119c299-fd0a-5bcc-91c9-81ef32618f71"))
+(pin "B8" (uuid "b1f15195-8606-5399-a8af-e9d9be7d59b0"))
+(pin "B9" (uuid "c0d7502b-d1fa-540c-9e24-4b058caa1e0a"))
+(pin "SH" (uuid "42796ba5-aa36-5a60-8840-c4b704da98f1"))
+(pin "A12" (uuid "26e08184-faea-5814-a1fc-5ec0e4a638bb"))
+(pin "B12" (uuid "122f3ecd-ac90-50e3-a2c7-48d329e3a1e4"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "J1") (unit 1))))
+)
+(symbol (lib_id "Device:R") (at 66.04 93.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "22bb2ba0-0cc8-5b50-b0da-0d20c78b76a9")
+(property "Reference" "R1" (at 68.58 92.71 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "5k1" (at 68.58 95.25 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_R0603" (at 66.04 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 66.04 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "CC1-Pull-down (Senke)" (at 66.04 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C23186" (at 66.04 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 66.04 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "0603WAF5101T5E" (at 66.04 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "UNI-ROYAL" (at 66.04 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Dickschicht 0603, 1 %, 100 mW" (at 66.04 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 66.04 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 66.04 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "d07bd659-ebb3-5d47-a7bd-79e84327b78b"))
+(pin "2" (uuid "6d8ca110-b6d4-51e5-b5d0-ccbab4e0cf2c"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "R1") (unit 1))))
+)
+(symbol (lib_id "Device:R") (at 73.66 93.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0ae95318-5421-53e7-9db0-5eb37843ab08")
+(property "Reference" "R2" (at 76.2 92.71 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "5k1" (at 76.2 95.25 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_R0603" (at 73.66 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 73.66 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "CC2-Pull-down (Senke)" (at 73.66 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C23186" (at 73.66 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 73.66 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "0603WAF5101T5E" (at 73.66 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "UNI-ROYAL" (at 73.66 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Dickschicht 0603, 1 %, 100 mW" (at 73.66 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 73.66 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 73.66 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "c1b1dabc-7088-5b9a-90af-a5aa6a862d40"))
+(pin "2" (uuid "c0737d33-e32e-57d0-9840-993902aab195"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "R2") (unit 1))))
+)
+(symbol (lib_id "Device:D_Zener") (at 96.52 81.28 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9802d32f-6695-5c60-8d2e-d83f52a88b02")
+(property "Reference" "D1" (at 96.52 78.74 0) (effects (font (size 1.27 1.27))))
+(property "Value" "SMF5.0A" (at 96.52 83.82 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "kopfhoerer:JLC_D_SMF_SOD-123FL" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "TVS VBUS_L" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C193402" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "SMF5.0A" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "MDD" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "TVS unidirektional 5 V, Kathode = Pad 1 an VBUS" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "C151296" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "SMF5.0A (MDD) -> SMF5.0A anderer Hersteller, pinkompatibel" (at 96.52 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "2c31140f-b0dc-5d31-b257-13f3c84ffcd4"))
+(pin "2" (uuid "e69f1e1c-2056-5fcb-9423-1736369431bc"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "D1") (unit 1))))
+)
+(symbol (lib_id "power:PWR_FLAG") (at 137.16 157.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "20331c12-8f07-5da2-bf4a-16ab93ad1a5c")
+(property "Reference" "#FLG01" (at 137.16 155.57 0) (effects (font (size 1.27 1.27))))
+(property "Value" "PWR_FLAG" (at 137.16 153.67 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 137.16 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 137.16 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 137.16 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "" (at 137.16 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "–" (at 137.16 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "" (at 137.16 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "" (at 137.16 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "" (at 137.16 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 137.16 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 137.16 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "baf27b82-d0d9-536c-b4be-1335a215cfa9"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "#FLG01") (unit 1))))
+)
+(symbol (lib_id "power:PWR_FLAG") (at 144.78 157.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "8f9693d4-0737-5083-a81e-966cc79f7ec5")
+(property "Reference" "#FLG02" (at 144.78 155.57 0) (effects (font (size 1.27 1.27))))
+(property "Value" "PWR_FLAG" (at 144.78 153.67 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 144.78 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 144.78 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 144.78 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "" (at 144.78 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "–" (at 144.78 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "" (at 144.78 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "" (at 144.78 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "" (at 144.78 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 144.78 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 144.78 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "cba0cdb9-23b4-5531-841a-3e4c8a11123c"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "#FLG02") (unit 1))))
+)
+(symbol (lib_id "power:PWR_FLAG") (at 152.4 157.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "7344d855-f588-5fc8-8b78-9896e47a9b77")
+(property "Reference" "#FLG03" (at 152.4 155.57 0) (effects (font (size 1.27 1.27))))
+(property "Value" "PWR_FLAG" (at 152.4 153.67 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 152.4 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 152.4 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 152.4 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "" (at 152.4 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "–" (at 152.4 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "" (at 152.4 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "" (at 152.4 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "" (at 152.4 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 152.4 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 152.4 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "e8622f86-9dfe-58fd-ab4c-0a26b0aa14bd"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "#FLG03") (unit 1))))
+)
+(symbol (lib_id "power:PWR_FLAG") (at 160.02 157.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "81307a81-0470-5f82-a293-f42115fe32ab")
+(property "Reference" "#FLG04" (at 160.02 155.57 0) (effects (font (size 1.27 1.27))))
+(property "Value" "PWR_FLAG" (at 160.02 153.67 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 160.02 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 160.02 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 160.02 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "" (at 160.02 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "–" (at 160.02 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "" (at 160.02 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "" (at 160.02 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "" (at 160.02 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 160.02 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 160.02 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "2c33198b-5433-5367-bdac-84940463a025"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "#FLG04") (unit 1))))
+)
+(symbol (lib_id "kopfhoerer:TPS2116DRL") (at 139.7 86.36 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5bc592bc-2e37-5110-88d2-c78880bf1a93")
+(property "Reference" "U8" (at 139.7 74.93 0) (effects (font (size 1.27 1.27))))
+(property "Value" "TPS2116DRLR" (at 139.7 77.47 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "kopfhoerer:JLC_SOT-583-8_TPS2116DRL" (at 139.7 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 139.7 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "Umschalter Buchsen -> Lader-Eingang (Vorrang VBUS_R)" (at 139.7 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C3235557" (at 139.7 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 139.7 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "TPS2116DRLR" (at 139.7 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "Texas Instruments" (at 139.7 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Leistungsumschalter 2:1, 1,6–5,5 V, 40 mΩ, Rückstromsperre, SOT-583 (DRL), Extended" (at 139.7 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 139.7 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "TPS2116DRLR (51566 Stk. am 01.12.2026, Extended): kein pinkompatibler Ersatz; Ausweichlösung 2× AO3401A kreuzgekoppelt + 100 kΩ (SCHALTUNG.md)" (at 139.7 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "ebe627c6-bf60-58de-95c1-f57e5112737c"))
+(pin "2" (uuid "42996458-647a-5b74-ad78-038e733b2a5c"))
+(pin "3" (uuid "ce9038ac-0ab5-5846-b6c6-d64c1964903c"))
+(pin "4" (uuid "2c3df09c-d553-53ae-a496-09df802ecfa6"))
+(pin "5" (uuid "b24d09cf-b00b-5f04-8e0a-3e7cab926f75"))
+(pin "6" (uuid "9fdcea06-5958-50c8-8015-83583f140edd"))
+(pin "7" (uuid "ee012646-176f-58b9-aa99-9bec3b50e2f4"))
+(pin "8" (uuid "d8d02e31-54c4-5c04-8be7-eb70ce4b1571"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "U8") (unit 1))))
+)
+(symbol (lib_id "Device:R") (at 172.72 96.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "92904e8c-deda-51fc-8163-1d57cdbe2bb1")
+(property "Reference" "R43" (at 175.26 95.25 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "33k" (at 175.26 97.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_R0603" (at 172.72 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 172.72 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "PR1-Teiler oben: Schwelle VBUS_R = 1 V × (33k+10k)/10k = 4,3 V (Entwurf 7: war 30k = 4,0 V)" (at 172.72 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C4216" (at 172.72 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 172.72 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "0603WAF3302T5E" (at 172.72 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "UNI-ROYAL" (at 172.72 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Dickschicht 0603, 1 %, 100 mW" (at 172.72 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 172.72 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 172.72 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "0c683573-dfd3-53a9-b2c1-59623e4cecdc"))
+(pin "2" (uuid "ee18b8a8-71aa-5f3a-8474-051e065f15f8"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "R43") (unit 1))))
+)
+(symbol (lib_id "Device:R") (at 180.34 96.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "80a5c68d-d66b-51d8-bef0-ddfa0d75f19c")
+(property "Reference" "R44" (at 182.88 95.25 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "10k" (at 182.88 97.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_R0603" (at 180.34 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 180.34 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "PR1-Teiler unten (zieht VBUS_R ohne Kabel/Netzteil auf GND)" (at 180.34 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 180.34 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 180.34 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "0603WAF1002T5E" (at 180.34 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "UNI-ROYAL" (at 180.34 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Dickschicht 0603, 1 %, 100 mW" (at 180.34 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 180.34 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 180.34 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "2cc7856f-50b3-5e72-a047-00b578128193"))
+(pin "2" (uuid "30a2eaba-5b0c-51d3-b9cc-c73966141302"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "R44") (unit 1))))
+)
+(symbol (lib_id "Device:C") (at 187.96 96.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "241d0c4d-7431-5845-9d28-902c7a689d43")
+(property "Reference" "C26" (at 190.5 95.25 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "1u" (at 190.5 97.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_C0603" (at 187.96 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 187.96 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "VIN1-Eingangskondensator TPS2116 (Datenblatt 9: CIN 1 µF)" (at 187.96 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C15849" (at 187.96 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 187.96 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "CL10A105KB8NNNC" (at 187.96 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "Samsung" (at 187.96 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "1 µF 50 V X5R 0603" (at 187.96 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 187.96 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 187.96 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "3d31ee2b-c18d-55f3-be25-efe9163cf551"))
+(pin "2" (uuid "342e78b6-c415-561f-9b27-5c0ccfbf803e"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "C26") (unit 1))))
+)
+(symbol (lib_id "Device:C") (at 195.58 96.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9f0f4acb-b4fa-529b-b595-9e3ad65855b8")
+(property "Reference" "C27" (at 198.12 95.25 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "1u" (at 198.12 97.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_C0603" (at 195.58 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 195.58 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "VIN2-Eingangskondensator TPS2116 (Datenblatt 9: CIN 1 µF)" (at 195.58 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C15849" (at 195.58 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 195.58 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "CL10A105KB8NNNC" (at 195.58 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "Samsung" (at 195.58 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "1 µF 50 V X5R 0603" (at 195.58 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 195.58 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 195.58 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "3c978215-d689-526f-ae89-79e7c4d6a128"))
+(pin "2" (uuid "0cafd388-0b69-54d5-92ec-2040077b23e7"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "C27") (unit 1))))
+)
+(symbol (lib_id "Device:R") (at 203.2 96.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3e70dd9d-77b8-5ef8-9e6f-fd06c17bfa67")
+(property "Reference" "R45" (at 205.74 95.25 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "10k" (at 205.74 97.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_R0603" (at 203.2 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 203.2 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "Pull-down VBUS_L (definierter Pegel ohne Stecker; Entwurf 7: war R40, jetzt eindeutig getrennt von R40 = CC1 auf R)" (at 203.2 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 203.2 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 203.2 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "0603WAF1002T5E" (at 203.2 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "UNI-ROYAL" (at 203.2 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Dickschicht 0603, 1 %, 100 mW" (at 203.2 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 203.2 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 203.2 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "ec0f0d1f-fd06-545e-bdc8-b99e537b3c3d"))
+(pin "2" (uuid "afabd83c-f19a-5f4d-8b50-b0f87f7248ce"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "R45") (unit 1))))
+)
+(symbol (lib_id "Device:C") (at 210.82 96.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6f035731-56f6-55fd-b5dc-97000b0cd223")
+(property "Reference" "C29" (at 213.36 95.25 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "4u7" (at 213.36 97.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_C0603" (at 210.82 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 210.82 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "Hotplug-Dämpfung VBUS_L (4,7 µF in Reihe mit R49 1 Ω)" (at 210.82 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C19666" (at 210.82 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 210.82 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "CL10A475KO8NNNC" (at 210.82 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "Samsung" (at 210.82 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "4,7 µF 16 V X5R 0603 (Basic)" (at 210.82 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 210.82 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 210.82 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "6f09c694-4578-54e2-b98d-1553dcd7c5fe"))
+(pin "2" (uuid "c5cd8427-b4db-5612-95d1-c70856a1d2e9"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "C29") (unit 1))))
+)
+(symbol (lib_id "Device:R") (at 218.44 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8756eceb-530e-5492-a527-6d555f87119b")
+(property "Reference" "R49" (at 220.98 97.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "1R" (at 220.98 100.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_R0603" (at 218.44 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 218.44 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "Hotplug-Dämpfung VBUS_L: Serienwiderstand zu C29" (at 218.44 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C22936" (at 218.44 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 218.44 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "0603WAF100KT5E" (at 218.44 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "UNI-ROYAL" (at 218.44 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Dickschicht 0603, 1 %, 100 mW" (at 218.44 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 218.44 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 218.44 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "b3c72971-bef0-57b5-a022-0ff2b27d8227"))
+(pin "2" (uuid "657d028c-1bcb-5ef6-9fdb-b621f358e6a0"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "R49") (unit 1))))
+)
+(symbol (lib_id "kopfhoerer:BQ25172DSG") (at 269.24 86.36 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d9fb7267-2c4f-5d4a-9f18-05915ad5bbcb")
+(property "Reference" "U5" (at 269.24 69.85 0) (effects (font (size 1.27 1.27))))
+(property "Value" "BQ25172DSGR" (at 269.24 72.39 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "kopfhoerer:JLC_WSON-8_2x2_BQ25172" (at 269.24 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 269.24 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "Lader 3× NiMH, 80 mA, 16 h" (at 269.24 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C5189434" (at 269.24 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 269.24 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "BQ25172DSGR" (at 269.24 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "Texas Instruments" (at 269.24 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "NiMH-Linearlader 1–6 Zellen, WSON-8" (at 269.24 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "C93054" (at 269.24 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "BQ25172 (2589 Stk.) -> CN3085: NICHT pinkompatibel, anderes Ladeverfahren – nur mit Umbau" (at 269.24 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "49533bed-be88-547a-8add-453d941a299b"))
+(pin "2" (uuid "a14d03da-9b62-5098-843e-2283463bdb3b"))
+(pin "3" (uuid "3bfd1a6d-d4f6-5e16-93af-47dd16b45f28"))
+(pin "4" (uuid "48046cd6-e12b-5bc3-8ed8-4ad5642b3e07"))
+(pin "5" (uuid "2108a19b-cc39-5055-9e5c-d6cef83ac47f"))
+(pin "6" (uuid "8f8d6835-d126-50a3-b4d3-7cabd18f0091"))
+(pin "7" (uuid "bbff0b71-bfe4-547f-bc50-00de0273c8de"))
+(pin "8" (uuid "75014c5e-791f-5b9d-9eae-b656ce7be1b6"))
+(pin "9" (uuid "1a15523d-5e7b-5e12-8236-c35c0a3f1a4a"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "U5") (unit 1))))
+)
+(symbol (lib_id "Device:C") (at 304.8 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f8535312-ac07-51d6-942a-91fa70c64430")
+(property "Reference" "C1" (at 307.34 97.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "1u" (at 307.34 100.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_C0603" (at 304.8 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 304.8 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "Lader IN = Ausgangskondensator TPS2116 (Datenblatt: COUT ≥ 0,1 µF)" (at 304.8 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C15849" (at 304.8 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 304.8 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "CL10A105KB8NNNC" (at 304.8 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "Samsung" (at 304.8 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "1 µF 50 V X5R 0603" (at 304.8 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 304.8 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 304.8 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "7d13039c-dd87-50c0-8ff8-5e524249930b"))
+(pin "2" (uuid "a1ef3340-3a0a-52a2-9a4f-011eff7f9faa"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "C1") (unit 1))))
+)
+(symbol (lib_id "Device:C") (at 312.42 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "54f1c60e-283d-54c0-8128-9fd73e85620d")
+(property "Reference" "C2" (at 314.96 97.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "1u" (at 314.96 100.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_C0603" (at 312.42 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 312.42 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "Lader OUT (Akku-Puffer C3 sitzt auf R)" (at 312.42 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C15849" (at 312.42 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 312.42 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "CL10A105KB8NNNC" (at 312.42 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "Samsung" (at 312.42 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "1 µF 50 V X5R 0603" (at 312.42 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 312.42 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 312.42 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "00e7fee1-5f0e-56c7-98b9-e2445128e118"))
+(pin "2" (uuid "a683e50d-cb56-5430-8709-e27e4a4434f2"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "C2") (unit 1))))
+)
+(symbol (lib_id "Device:R") (at 320.04 101.6 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "264a4ade-08ee-557e-8ed3-305e8b77168c")
+(property "Reference" "R3" (at 322.58 100.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "3k74" (at 322.58 102.87 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_R0603" (at 320.04 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 320.04 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "ISET: 300 AΩ / 3,74 kΩ = 80 mA" (at 320.04 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C23016" (at 320.04 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 320.04 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "0603WAF3741T5E" (at 320.04 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "UNI-ROYAL" (at 320.04 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Dickschicht 0603, 1 %, 100 mW" (at 320.04 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "C23186" (at 320.04 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "3,74 kΩ (15112 Stk.): Notersatz nur als Wertänderung (z. B. 3,6 kΩ -> 83 mA) – nicht 1:1" (at 320.04 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "0196907f-12c3-597c-b55b-30a037d3396d"))
+(pin "2" (uuid "ded4a72a-0bc8-5b99-9278-6b9a9ea60ce0"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "R3") (unit 1))))
+)
+(symbol (lib_id "Device:R") (at 327.66 101.6 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9445d992-a289-5a86-93cf-4ef8736caef3")
+(property "Reference" "R4" (at 330.2 100.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "24k" (at 330.2 102.87 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_R0603" (at 327.66 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 327.66 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "VSET: 24 kΩ = 3 Zellen" (at 327.66 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C23352" (at 327.66 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 327.66 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "0603WAF2402T5E" (at 327.66 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "UNI-ROYAL" (at 327.66 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Dickschicht 0603, 1 %, 100 mW" (at 327.66 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 327.66 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 327.66 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "e12ad56e-9e2f-543c-9491-fbde096a0fbf"))
+(pin "2" (uuid "b7704a0c-0ccc-5b81-a5aa-5ebf83f3cfb9"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "R4") (unit 1))))
+)
+(symbol (lib_id "Device:R") (at 335.28 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e3d8c737-3896-52fe-b7b6-e528221fc8d5")
+(property "Reference" "R5" (at 337.82 97.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "8k2" (at 337.82 100.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_R0603" (at 335.28 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 335.28 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "TMR: 8,2 kΩ = 16 h" (at 335.28 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25981" (at 335.28 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 335.28 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "0603WAF8201T5E" (at 335.28 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "UNI-ROYAL" (at 335.28 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Dickschicht 0603, 1 %, 100 mW" (at 335.28 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 335.28 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 335.28 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "04dcb1d2-b2bc-5128-b704-b50f64886346"))
+(pin "2" (uuid "7e237cf9-67e9-5c11-b4ff-9c4a4db996c8"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "R5") (unit 1))))
+)
+(symbol (lib_id "Jumper:SolderJumper_2_Open") (at 360.68 81.28 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "0687b3af-cfa8-5131-be94-121f6286c21c")
+(property "Reference" "LB7" (at 360.68 79.25 0) (effects (font (size 1.27 1.27))))
+(property "Value" "offen" (at 360.68 83.82 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm" (at 360.68 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 360.68 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "TS-Ersatzwiderstand (nur ohne NTC schließen)" (at 360.68 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "" (at 360.68 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "– (Lötbrücke)" (at 360.68 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "" (at 360.68 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "" (at 360.68 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Lötbrücke, werkseitig OFFEN" (at 360.68 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 360.68 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 360.68 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "abe4dfd0-cc02-52b8-869e-97f0a0941408"))
+(pin "2" (uuid "c5e9ebfb-eca3-5f53-9c8f-8ce1b5fc01c8"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "LB7") (unit 1))))
+)
+(symbol (lib_id "Device:R") (at 388.62 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "cb6de7de-8daf-5332-a4e4-659b294eaaa0")
+(property "Reference" "R32" (at 391.16 97.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "10k" (at 391.16 100.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "kopfhoerer:JLC_R0603" (at 388.62 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 388.62 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "TS-Ersatz 10 kΩ (DB: ohne NTC)" (at 388.62 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 388.62 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 388.62 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "0603WAF1002T5E" (at 388.62 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "UNI-ROYAL" (at 388.62 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Dickschicht 0603, 1 %, 100 mW" (at 388.62 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 388.62 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 388.62 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "f7f3d3e8-5245-5f80-912a-6162655e7a38"))
+(pin "2" (uuid "92d136bb-56ea-5744-a388-9bb4b01c36e6"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "R32") (unit 1))))
+)
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 40.64 157.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "37704943-2119-540a-8766-c956f9fdbf80")
+(property "Reference" "J5" (at 40.64 154.94 0) (effects (font (size 1.27 1.27))))
+(property "Value" "Treiber L" (at 40.64 162.56 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "kopfhoerer:JLC_JST_SH_SM02B-SRSS-TB" (at 40.64 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 40.64 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "Treiber links (Signal kommt über das Kabel vom Verstärker auf R)" (at 40.64 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C160402" (at 40.64 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 40.64 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "SM02B-SRSS-TB" (at 40.64 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "JST" (at 40.64 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "JST SH 2-pol. liegend" (at 40.64 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 40.64 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 40.64 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "5df917d4-2759-5e9d-bab2-e04e3364c041"))
+(pin "2" (uuid "ba137fbb-6f6c-57de-809a-55675801a919"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "J5") (unit 1))))
+)
+(symbol (lib_id "Connector_Generic:Conn_01x07") (at 68.58 165.1 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "edfee2d3-28bb-5119-b516-61b3400c550f")
+(property "Reference" "J6" (at 68.58 154.94 0) (effects (font (size 1.27 1.27))))
+(property "Value" "Kabel L-R" (at 68.58 175.26 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "kopfhoerer:JLC_JST_SH_SM07B-SRSS-TB" (at 68.58 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 68.58 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "Verbindungskabel zur Platine R" (at 68.58 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C160406" (at 68.58 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "bestücken (JLC SMT)" (at 68.58 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "SM07B-SRSS-TB" (at 68.58 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "JST" (at 68.58 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "JST SH 7-pol. liegend; Kabel durch den Bügel 1:1 (Pin 1 = Pin 1)" (at 68.58 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 68.58 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "SM07B-SRSS-TB (JLC 21124 Stk. am 01.12.2026): kein geprüfter Ersatz – Bestand am Bestelltag prüfen" (at 68.58 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "b1bb543e-7015-5659-8ad0-532aab1abf03"))
+(pin "2" (uuid "b039e4ba-6f2b-51ce-959b-020ab4f7f7ee"))
+(pin "3" (uuid "9b180b99-d730-5724-825c-f189b8fab81f"))
+(pin "4" (uuid "45e3a31f-2166-5eb0-bb19-8c1cdd679f52"))
+(pin "5" (uuid "96ede13c-8719-532c-8e01-7670162e1c59"))
+(pin "6" (uuid "eb008f52-2a3f-56ef-b934-31df93d48122"))
+(pin "7" (uuid "ce43fd07-fe1a-5b14-86f8-7afb188f138b"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "J6") (unit 1))))
+)
+(symbol (lib_id "Connector:TestPoint") (at 91.44 157.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "6cc3465d-bbe3-5df4-838c-abf2bfc5c38f")
+(property "Reference" "TP13" (at 91.44 152.4 0) (effects (font (size 1.27 1.27))))
+(property "Value" "VIN" (at 91.44 149.86 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 91.44 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 91.44 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "Testpad LADER_VIN" (at 91.44 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "" (at 91.44 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "– (Pad)" (at 91.44 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "" (at 91.44 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "" (at 91.44 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Testpad Ø 1,0 mm" (at 91.44 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 91.44 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 91.44 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "c5ad42de-20a8-56cb-ac09-0c406ad595cc"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "TP13") (unit 1))))
+)
+(symbol (lib_id "Connector:TestPoint") (at 99.06 157.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "9c867c50-d3f5-5d5a-96e6-25d39796c8e7")
+(property "Reference" "TP14" (at 99.06 152.4 0) (effects (font (size 1.27 1.27))))
+(property "Value" "GND" (at 99.06 149.86 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 99.06 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 99.06 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "Testpad GND" (at 99.06 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "" (at 99.06 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "– (Pad)" (at 99.06 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "" (at 99.06 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "" (at 99.06 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Testpad Ø 1,0 mm" (at 99.06 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 99.06 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 99.06 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "ca8c309d-ac60-50aa-be1d-4fabf766be58"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "TP14") (unit 1))))
+)
+(symbol (lib_id "Connector:TestPoint") (at 106.68 157.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "33569059-2db3-5f58-823a-fabafd622a07")
+(property "Reference" "TP15" (at 106.68 152.4 0) (effects (font (size 1.27 1.27))))
+(property "Value" "VBL" (at 106.68 149.86 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 106.68 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 106.68 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "Testpad VBAT_LADE" (at 106.68 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "" (at 106.68 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "– (Pad)" (at 106.68 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "" (at 106.68 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "" (at 106.68 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Testpad Ø 1,0 mm" (at 106.68 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 106.68 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 106.68 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "768f925c-b3c8-5754-8e18-29201b745de8"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "TP15") (unit 1))))
+)
+(symbol (lib_id "Connector:TestPoint") (at 114.3 157.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "e1a6a539-8649-520e-94fa-42d88d02bd24")
+(property "Reference" "TP16" (at 114.3 152.4 0) (effects (font (size 1.27 1.27))))
+(property "Value" "STAT" (at 114.3 149.86 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 114.3 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "~" (at 114.3 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "Testpad LADER_STAT" (at 114.3 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "" (at 114.3 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "JLC" "– (Pad)" (at 114.3 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "MPN" "" (at 114.3 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Manufacturer" "" (at 114.3 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Bemerkung" "Testpad Ø 1,0 mm" (at 114.3 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC_ERSATZ" "" (at 114.3 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Ersatz_Hinweis" "" (at 114.3 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "6c4ce5b3-b80d-5e3e-8263-a6f86440d2a9"))
+(instances (project "kopfhoerer_L" (path "/44efee1a-ff31-59b8-b819-6d470f6e6441" (reference "TP16") (unit 1))))
+)
+(sheet_instances (path "/" (page "1")))
+(embedded_fonts no)
+)

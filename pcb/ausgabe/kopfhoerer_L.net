@@ -1,0 +1,3799 @@
+(export
+	(version "E")
+	(design
+		(source "kopfhoerer_L.kicad_sch")
+		(date "2026-12-05T05:09:47")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Kopfhörer-Platine L, linke Muschel (USB-C Reserve + NiMH-Lader BQ25172)")
+				(company)
+				(rev "Entwurf 6 (Ringplatinen, 2 Lagen, USB-C rechts)")
+				(date "2026-12-01")
+				(source "kopfhoerer_L.kicad_sch")
+				(comment
+					(number "1")
+					(value "Soll-Schaltung: SCHALTUNG.md; Werte-Herleitung: generator/kopfhoerer_pcb.py")
+				)
+				(comment
+					(number "2")
+					(value "Platine L: Ladeteil, Kabel J6 zur Platine R")
+				)
+				(comment
+					(number "3")
+					(value "Lötbrücken statt Stiftleisten; Testpads für Pogo-Pins")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "1u")
+			(footprint "kopfhoerer:JLC_C0603")
+			(description "Lader IN = Ausgangskondensator TPS2116 (Datenblatt: COUT ≥ 0,1 µF)")
+			(fields
+				(field
+					(name "LCSC") "C15849")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "CL10A105KB8NNNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Bemerkung") "1 µF 50 V X5R 0603")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_C0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Lader IN = Ausgangskondensator TPS2116 (Datenblatt: COUT ≥ 0,1 µF)")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C15849")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A105KB8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Bemerkung")
+				(value "1 µF 50 V X5R 0603")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f8535312-ac07-51d6-942a-91fa70c64430")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "1u")
+			(footprint "kopfhoerer:JLC_C0603")
+			(description "Lader OUT (Akku-Puffer C3 sitzt auf R)")
+			(fields
+				(field
+					(name "LCSC") "C15849")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "CL10A105KB8NNNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Bemerkung") "1 µF 50 V X5R 0603")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_C0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Lader OUT (Akku-Puffer C3 sitzt auf R)")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C15849")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A105KB8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Bemerkung")
+				(value "1 µF 50 V X5R 0603")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "54f1c60e-283d-54c0-8128-9fd73e85620d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C26")
+			(value "1u")
+			(footprint "kopfhoerer:JLC_C0603")
+			(description "VIN1-Eingangskondensator TPS2116 (Datenblatt 9: CIN 1 µF)")
+			(fields
+				(field
+					(name "LCSC") "C15849")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "CL10A105KB8NNNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Bemerkung") "1 µF 50 V X5R 0603")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_C0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "VIN1-Eingangskondensator TPS2116 (Datenblatt 9: CIN 1 µF)")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C15849")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A105KB8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Bemerkung")
+				(value "1 µF 50 V X5R 0603")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "241d0c4d-7431-5845-9d28-902c7a689d43")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C27")
+			(value "1u")
+			(footprint "kopfhoerer:JLC_C0603")
+			(description "VIN2-Eingangskondensator TPS2116 (Datenblatt 9: CIN 1 µF)")
+			(fields
+				(field
+					(name "LCSC") "C15849")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "CL10A105KB8NNNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Bemerkung") "1 µF 50 V X5R 0603")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_C0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "VIN2-Eingangskondensator TPS2116 (Datenblatt 9: CIN 1 µF)")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C15849")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A105KB8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Bemerkung")
+				(value "1 µF 50 V X5R 0603")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9f0f4acb-b4fa-529b-b595-9e3ad65855b8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C29")
+			(value "4u7")
+			(footprint "kopfhoerer:JLC_C0603")
+			(description "Hotplug-Dämpfung VBUS_L (4,7 µF in Reihe mit R49 1 Ω)")
+			(fields
+				(field
+					(name "LCSC") "C19666")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "CL10A475KO8NNNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Bemerkung") "4,7 µF 16 V X5R 0603 (Basic)")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_C0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Hotplug-Dämpfung VBUS_L (4,7 µF in Reihe mit R49 1 Ω)")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C19666")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A475KO8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Bemerkung")
+				(value "4,7 µF 16 V X5R 0603 (Basic)")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6f035731-56f6-55fd-b5dc-97000b0cd223")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "SMF5.0A")
+			(footprint "kopfhoerer:JLC_D_SMF_SOD-123FL")
+			(description "TVS VBUS_L")
+			(fields
+				(field
+					(name "LCSC") "C193402")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "SMF5.0A")
+				(field
+					(name "Manufacturer") "MDD")
+				(field
+					(name "Bemerkung") "TVS unidirektional 5 V, Kathode = Pad 1 an VBUS")
+				(field
+					(name "LCSC_ERSATZ") "C151296")
+				(field
+					(name "Ersatz_Hinweis") "SMF5.0A (MDD) -> SMF5.0A anderer Hersteller, pinkompatibel")
+				(field
+					(name "Footprint") "kopfhoerer:JLC_D_SMF_SOD-123FL")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TVS VBUS_L")
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Zener")
+				(description "Zener diode")
+			)
+			(property
+				(name "LCSC")
+				(value "C193402")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "SMF5.0A")
+			)
+			(property
+				(name "Manufacturer")
+				(value "MDD")
+			)
+			(property
+				(name "Bemerkung")
+				(value "TVS unidirektional 5 V, Kathode = Pad 1 an VBUS")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "C151296")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "SMF5.0A (MDD) -> SMF5.0A anderer Hersteller, pinkompatibel")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9802d32f-6695-5c60-8d2e-d83f52a88b02")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "USB-C")
+			(footprint "kopfhoerer:JLC_USB-C_HRO_TYPE-C-31-M-12")
+			(description "USB-C links (Reserve, nur Laden; D+/D− offen)")
+			(fields
+				(field
+					(name "LCSC") "C165948")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "TYPE-C-31-M-12")
+				(field
+					(name "Manufacturer") "HRO")
+				(field
+					(name "Bemerkung") "USB-C-Buchse liegend, nur Senke 5 V")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_USB-C_HRO_TYPE-C-31-M-12")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "USB-C links (Reserve, nur Laden; D+/D− offen)")
+			)
+			(libsource
+				(lib "Connector")
+				(part "USB_C_Receptacle_USB2.0_16P")
+				(description "USB 2.0-only 16P Type-C Receptacle connector")
+			)
+			(property
+				(name "LCSC")
+				(value "C165948")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "TYPE-C-31-M-12")
+			)
+			(property
+				(name "Manufacturer")
+				(value "HRO")
+			)
+			(property
+				(name "Bemerkung")
+				(value "USB-C-Buchse liegend, nur Senke 5 V")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "usb universal serial bus type-C USB2.0")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "USB*C*Receptacle*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8c2596ba-87a7-518e-b5e8-617754d5f7d4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "SH")
+						)
+						(pin
+							(num "B1")
+						)
+						(pin
+							(num "B12")
+						)
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A12")
+						)
+						(pin
+							(num "A9")
+						)
+						(pin
+							(num "B4")
+						)
+						(pin
+							(num "B9")
+						)
+						(pin
+							(num "A4")
+						)
+						(pin
+							(num "A5")
+						)
+						(pin
+							(num "B5")
+						)
+						(pin
+							(num "A7")
+						)
+						(pin
+							(num "B7")
+						)
+						(pin
+							(num "A6")
+						)
+						(pin
+							(num "B6")
+						)
+						(pin
+							(num "A8")
+						)
+						(pin
+							(num "B8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J5")
+			(value "Treiber L")
+			(footprint "kopfhoerer:JLC_JST_SH_SM02B-SRSS-TB")
+			(description "Treiber links (Signal kommt über das Kabel vom Verstärker auf R)")
+			(fields
+				(field
+					(name "LCSC") "C160402")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "SM02B-SRSS-TB")
+				(field
+					(name "Manufacturer") "JST")
+				(field
+					(name "Bemerkung") "JST SH 2-pol. liegend")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_JST_SH_SM02B-SRSS-TB")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Treiber links (Signal kommt über das Kabel vom Verstärker auf R)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "LCSC")
+				(value "C160402")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "SM02B-SRSS-TB")
+			)
+			(property
+				(name "Manufacturer")
+				(value "JST")
+			)
+			(property
+				(name "Bemerkung")
+				(value "JST SH 2-pol. liegend")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "37704943-2119-540a-8766-c956f9fdbf80")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J6")
+			(value "Kabel L-R")
+			(footprint "kopfhoerer:JLC_JST_SH_SM07B-SRSS-TB")
+			(description "Verbindungskabel zur Platine R")
+			(fields
+				(field
+					(name "LCSC") "C160406")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "SM07B-SRSS-TB")
+				(field
+					(name "Manufacturer") "JST")
+				(field
+					(name "Bemerkung") "JST SH 7-pol. liegend; Kabel durch den Bügel 1:1 (Pin 1 = Pin 1)")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis") "SM07B-SRSS-TB (JLC 21124 Stk. am 01.12.2026): kein geprüfter Ersatz – Bestand am Bestelltag prüfen")
+				(field
+					(name "Footprint") "kopfhoerer:JLC_JST_SH_SM07B-SRSS-TB")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Verbindungskabel zur Platine R")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x07")
+				(description "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "LCSC")
+				(value "C160406")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "SM07B-SRSS-TB")
+			)
+			(property
+				(name "Manufacturer")
+				(value "JST")
+			)
+			(property
+				(name "Bemerkung")
+				(value "JST SH 7-pol. liegend; Kabel durch den Bügel 1:1 (Pin 1 = Pin 1)")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "SM07B-SRSS-TB (JLC 21124 Stk. am 01.12.2026): kein geprüfter Ersatz – Bestand am Bestelltag prüfen")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "edfee2d3-28bb-5119-b516-61b3400c550f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "LB7")
+			(value "offen")
+			(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
+			(description "TS-Ersatzwiderstand (nur ohne NTC schließen)")
+			(fields
+				(field
+					(name "LCSC")
+				)
+				(field
+					(name "JLC") "– (Lötbrücke)")
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Manufacturer")
+				)
+				(field
+					(name "Bemerkung") "Lötbrücke, werkseitig OFFEN")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TS-Ersatzwiderstand (nur ohne NTC schließen)")
+			)
+			(libsource
+				(lib "Jumper")
+				(part "SolderJumper_2_Open")
+				(description "Solder Jumper, 2-pole, open")
+			)
+			(property
+				(name "LCSC")
+				(value "")
+			)
+			(property
+				(name "JLC")
+				(value "– (Lötbrücke)")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Lötbrücke, werkseitig OFFEN")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "solder jumper SPST")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SolderJumper*Open*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0687b3af-cfa8-5131-be94-121f6286c21c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "5k1")
+			(footprint "kopfhoerer:JLC_R0603")
+			(description "CC1-Pull-down (Senke)")
+			(fields
+				(field
+					(name "LCSC") "C23186")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "0603WAF5101T5E")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Bemerkung") "Dickschicht 0603, 1 %, 100 mW")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "CC1-Pull-down (Senke)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C23186")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF5101T5E")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Dickschicht 0603, 1 %, 100 mW")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "22bb2ba0-0cc8-5b50-b0da-0d20c78b76a9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "5k1")
+			(footprint "kopfhoerer:JLC_R0603")
+			(description "CC2-Pull-down (Senke)")
+			(fields
+				(field
+					(name "LCSC") "C23186")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "0603WAF5101T5E")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Bemerkung") "Dickschicht 0603, 1 %, 100 mW")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "CC2-Pull-down (Senke)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C23186")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF5101T5E")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Dickschicht 0603, 1 %, 100 mW")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0ae95318-5421-53e7-9db0-5eb37843ab08")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "3k74")
+			(footprint "kopfhoerer:JLC_R0603")
+			(description "ISET: 300 AΩ / 3,74 kΩ = 80 mA")
+			(fields
+				(field
+					(name "LCSC") "C23016")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "0603WAF3741T5E")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Bemerkung") "Dickschicht 0603, 1 %, 100 mW")
+				(field
+					(name "LCSC_ERSATZ") "C23186")
+				(field
+					(name "Ersatz_Hinweis") "3,74 kΩ (15112 Stk.): Notersatz nur als Wertänderung (z. B. 3,6 kΩ -> 83 mA) – nicht 1:1")
+				(field
+					(name "Footprint") "kopfhoerer:JLC_R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "ISET: 300 AΩ / 3,74 kΩ = 80 mA")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C23016")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF3741T5E")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Dickschicht 0603, 1 %, 100 mW")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "C23186")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "3,74 kΩ (15112 Stk.): Notersatz nur als Wertänderung (z. B. 3,6 kΩ -> 83 mA) – nicht 1:1")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "264a4ade-08ee-557e-8ed3-305e8b77168c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "24k")
+			(footprint "kopfhoerer:JLC_R0603")
+			(description "VSET: 24 kΩ = 3 Zellen")
+			(fields
+				(field
+					(name "LCSC") "C23352")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "0603WAF2402T5E")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Bemerkung") "Dickschicht 0603, 1 %, 100 mW")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "VSET: 24 kΩ = 3 Zellen")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C23352")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF2402T5E")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Dickschicht 0603, 1 %, 100 mW")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9445d992-a289-5a86-93cf-4ef8736caef3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "8k2")
+			(footprint "kopfhoerer:JLC_R0603")
+			(description "TMR: 8,2 kΩ = 16 h")
+			(fields
+				(field
+					(name "LCSC") "C25981")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "0603WAF8201T5E")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Bemerkung") "Dickschicht 0603, 1 %, 100 mW")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TMR: 8,2 kΩ = 16 h")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25981")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF8201T5E")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Dickschicht 0603, 1 %, 100 mW")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e3d8c737-3896-52fe-b7b6-e528221fc8d5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R32")
+			(value "10k")
+			(footprint "kopfhoerer:JLC_R0603")
+			(description "TS-Ersatz 10 kΩ (DB: ohne NTC)")
+			(fields
+				(field
+					(name "LCSC") "C25804")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Bemerkung") "Dickschicht 0603, 1 %, 100 mW")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TS-Ersatz 10 kΩ (DB: ohne NTC)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25804")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Dickschicht 0603, 1 %, 100 mW")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cb6de7de-8daf-5332-a4e4-659b294eaaa0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R43")
+			(value "33k")
+			(footprint "kopfhoerer:JLC_R0603")
+			(description "PR1-Teiler oben: Schwelle VBUS_R = 1 V × (33k+10k)/10k = 4,3 V (Entwurf 7: war 30k = 4,0 V)")
+			(fields
+				(field
+					(name "LCSC") "C4216")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "0603WAF3302T5E")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Bemerkung") "Dickschicht 0603, 1 %, 100 mW")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "PR1-Teiler oben: Schwelle VBUS_R = 1 V × (33k+10k)/10k = 4,3 V (Entwurf 7: war 30k = 4,0 V)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C4216")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF3302T5E")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Dickschicht 0603, 1 %, 100 mW")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "92904e8c-deda-51fc-8163-1d57cdbe2bb1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R44")
+			(value "10k")
+			(footprint "kopfhoerer:JLC_R0603")
+			(description "PR1-Teiler unten (zieht VBUS_R ohne Kabel/Netzteil auf GND)")
+			(fields
+				(field
+					(name "LCSC") "C25804")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Bemerkung") "Dickschicht 0603, 1 %, 100 mW")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "PR1-Teiler unten (zieht VBUS_R ohne Kabel/Netzteil auf GND)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25804")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Dickschicht 0603, 1 %, 100 mW")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "80a5c68d-d66b-51d8-bef0-ddfa0d75f19c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R45")
+			(value "10k")
+			(footprint "kopfhoerer:JLC_R0603")
+			(description "Pull-down VBUS_L (definierter Pegel ohne Stecker; Entwurf 7: war R40, jetzt eindeutig getrennt von R40 = CC1 auf R)")
+			(fields
+				(field
+					(name "LCSC") "C25804")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Bemerkung") "Dickschicht 0603, 1 %, 100 mW")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Pull-down VBUS_L (definierter Pegel ohne Stecker; Entwurf 7: war R40, jetzt eindeutig getrennt von R40 = CC1 auf R)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25804")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Dickschicht 0603, 1 %, 100 mW")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3e70dd9d-77b8-5ef8-9e6f-fd06c17bfa67")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R49")
+			(value "1R")
+			(footprint "kopfhoerer:JLC_R0603")
+			(description "Hotplug-Dämpfung VBUS_L: Serienwiderstand zu C29")
+			(fields
+				(field
+					(name "LCSC") "C22936")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "0603WAF100KT5E")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Bemerkung") "Dickschicht 0603, 1 %, 100 mW")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "kopfhoerer:JLC_R0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Hotplug-Dämpfung VBUS_L: Serienwiderstand zu C29")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C22936")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF100KT5E")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Dickschicht 0603, 1 %, 100 mW")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8756eceb-530e-5492-a527-6d555f87119b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP13")
+			(value "VIN")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(description "Testpad LADER_VIN")
+			(fields
+				(field
+					(name "LCSC")
+				)
+				(field
+					(name "JLC") "– (Pad)")
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Manufacturer")
+				)
+				(field
+					(name "Bemerkung") "Testpad Ø 1,0 mm")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Testpad LADER_VIN")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "LCSC")
+				(value "")
+			)
+			(property
+				(name "JLC")
+				(value "– (Pad)")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Testpad Ø 1,0 mm")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6cc3465d-bbe3-5df4-838c-abf2bfc5c38f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP14")
+			(value "GND")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(description "Testpad GND")
+			(fields
+				(field
+					(name "LCSC")
+				)
+				(field
+					(name "JLC") "– (Pad)")
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Manufacturer")
+				)
+				(field
+					(name "Bemerkung") "Testpad Ø 1,0 mm")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Testpad GND")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "LCSC")
+				(value "")
+			)
+			(property
+				(name "JLC")
+				(value "– (Pad)")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Testpad Ø 1,0 mm")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9c867c50-d3f5-5d5a-96e6-25d39796c8e7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP15")
+			(value "VBL")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(description "Testpad VBAT_LADE")
+			(fields
+				(field
+					(name "LCSC")
+				)
+				(field
+					(name "JLC") "– (Pad)")
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Manufacturer")
+				)
+				(field
+					(name "Bemerkung") "Testpad Ø 1,0 mm")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Testpad VBAT_LADE")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "LCSC")
+				(value "")
+			)
+			(property
+				(name "JLC")
+				(value "– (Pad)")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Testpad Ø 1,0 mm")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "33569059-2db3-5f58-823a-fabafd622a07")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP16")
+			(value "STAT")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(description "Testpad LADER_STAT")
+			(fields
+				(field
+					(name "LCSC")
+				)
+				(field
+					(name "JLC") "– (Pad)")
+				(field
+					(name "MPN")
+				)
+				(field
+					(name "Manufacturer")
+				)
+				(field
+					(name "Bemerkung") "Testpad Ø 1,0 mm")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis")
+				)
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Testpad LADER_STAT")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "LCSC")
+				(value "")
+			)
+			(property
+				(name "JLC")
+				(value "– (Pad)")
+			)
+			(property
+				(name "MPN")
+				(value "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Testpad Ø 1,0 mm")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e1a6a539-8649-520e-94fa-42d88d02bd24")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U5")
+			(value "BQ25172DSGR")
+			(footprint "kopfhoerer:JLC_WSON-8_2x2_BQ25172")
+			(description "Lader 3× NiMH, 80 mA, 16 h")
+			(fields
+				(field
+					(name "LCSC") "C5189434")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "BQ25172DSGR")
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "Bemerkung") "NiMH-Linearlader 1–6 Zellen, WSON-8")
+				(field
+					(name "LCSC_ERSATZ") "C93054")
+				(field
+					(name "Ersatz_Hinweis") "BQ25172 (2589 Stk.) -> CN3085: NICHT pinkompatibel, anderes Ladeverfahren – nur mit Umbau")
+				(field
+					(name "Footprint") "kopfhoerer:JLC_WSON-8_2x2_BQ25172")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Lader 3× NiMH, 80 mA, 16 h")
+			)
+			(libsource
+				(lib "kopfhoerer")
+				(part "BQ25172DSG")
+				(description "800-mA-Linearlader für 1–6 NiMH-Zellen, WSON-8 (DSG), Pad 9 = EP")
+			)
+			(property
+				(name "LCSC")
+				(value "C5189434")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "BQ25172DSGR")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "Bemerkung")
+				(value "NiMH-Linearlader 1–6 Zellen, WSON-8")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "C93054")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "BQ25172 (2589 Stk.) -> CN3085: NICHT pinkompatibel, anderes Ladeverfahren – nur mit Umbau")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d9fb7267-2c4f-5d4a-9f18-05915ad5bbcb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U8")
+			(value "TPS2116DRLR")
+			(footprint "kopfhoerer:JLC_SOT-583-8_TPS2116DRL")
+			(description "Umschalter Buchsen -> Lader-Eingang (Vorrang VBUS_R)")
+			(fields
+				(field
+					(name "LCSC") "C3235557")
+				(field
+					(name "JLC") "bestücken (JLC SMT)")
+				(field
+					(name "MPN") "TPS2116DRLR")
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "Bemerkung") "Leistungsumschalter 2:1, 1,6–5,5 V, 40 mΩ, Rückstromsperre, SOT-583 (DRL), Extended")
+				(field
+					(name "LCSC_ERSATZ")
+				)
+				(field
+					(name "Ersatz_Hinweis") "TPS2116DRLR (51566 Stk. am 01.12.2026, Extended): kein pinkompatibler Ersatz; Ausweichlösung 2× AO3401A kreuzgekoppelt + 100 kΩ (SCHALTUNG.md)")
+				(field
+					(name "Footprint") "kopfhoerer:JLC_SOT-583-8_TPS2116DRL")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Umschalter Buchsen -> Lader-Eingang (Vorrang VBUS_R)")
+			)
+			(libsource
+				(lib "kopfhoerer")
+				(part "TPS2116DRL")
+				(description "Leistungsumschalter 2:1 mit Prioritäts-/Handbetrieb, 1,6–5,5 V, Rückstromsperre, SOT-583 (DRL)")
+			)
+			(property
+				(name "LCSC")
+				(value "C3235557")
+			)
+			(property
+				(name "JLC")
+				(value "bestücken (JLC SMT)")
+			)
+			(property
+				(name "MPN")
+				(value "TPS2116DRLR")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "Bemerkung")
+				(value "Leistungsumschalter 2:1, 1,6–5,5 V, 40 mΩ, Rückstromsperre, SOT-583 (DRL), Extended")
+			)
+			(property
+				(name "LCSC_ERSATZ")
+				(value "")
+			)
+			(property
+				(name "Ersatz_Hinweis")
+				(value "TPS2116DRLR (51566 Stk. am 01.12.2026, Extended): kein pinkompatibler Ersatz; Ausweichlösung 2× AO3401A kreuzgekoppelt + 100 kΩ (SCHALTUNG.md)")
+			)
+			(property
+				(name "Sheetname")
+				(value "kopfhoerer_L")
+			)
+			(property
+				(name "Sheetfile")
+				(value "kopfhoerer_L.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5bc592bc-2e37-5110-88d2-c78880bf1a93")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector")
+			(part "TestPoint")
+			(description "test point")
+			(footprints
+				(fp "Pin*")
+				(fp "Test*")
+			)
+			(fields
+				(field
+					(name "Reference") "TP")
+				(field
+					(name "Value") "TestPoint")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector")
+			(part "USB_C_Receptacle_USB2.0_16P")
+			(description "USB 2.0-only 16P Type-C Receptacle connector")
+			(docs "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+			(footprints
+				(fp "USB*C*Receptacle*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "USB_C_Receptacle_USB2.0_16P")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+				(field
+					(name "Description") "USB 2.0-only 16P Type-C Receptacle connector")
+			)
+			(pins
+				(pin
+					(num "A1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "A4")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "A5")
+					(name "CC1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A6")
+					(name "D+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A7")
+					(name "D-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A8")
+					(name "SBU1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A9")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "A12")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B4")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "B5")
+					(name "CC2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B6")
+					(name "D+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B7")
+					(name "D-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B8")
+					(name "SBU2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B9")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "B12")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "SH")
+					(name "SHIELD")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x02")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x02")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x07")
+			(description "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x07")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Pin_7")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "D_Zener")
+			(description "Zener diode")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_Zener")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Zener diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Jumper")
+			(part "SolderJumper_2_Open")
+			(description "Solder Jumper, 2-pole, open")
+			(footprints
+				(fp "SolderJumper*Open*")
+			)
+			(fields
+				(field
+					(name "Reference") "JP")
+				(field
+					(name "Value") "SolderJumper_2_Open")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Solder Jumper, 2-pole, open")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "B")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "kopfhoerer")
+			(part "BQ25172DSG")
+			(description "800-mA-Linearlader für 1–6 NiMH-Zellen, WSON-8 (DSG), Pad 9 = EP")
+			(docs "https://www.ti.com/lit/ds/symlink/bq25172.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "BQ25172DSG")
+				(field
+					(name "Footprint") "Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/bq25172.pdf")
+				(field
+					(name "Description") "800-mA-Linearlader für 1–6 NiMH-Zellen, WSON-8 (DSG), Pad 9 = EP")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "IN")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "ISET")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "TS")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "STAT")
+					(type "open_collector")
+				)
+				(pin
+					(num "6")
+					(name "TMR")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "VSET")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "OUT")
+					(type "power_out")
+				)
+				(pin
+					(num "9")
+					(name "EP")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "kopfhoerer")
+			(part "TPS2116DRL")
+			(description "Leistungsumschalter 2:1 mit Prioritäts-/Handbetrieb, 1,6–5,5 V, Rückstromsperre, SOT-583 (DRL)")
+			(docs "https://www.ti.com/lit/ds/symlink/tps2116.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TPS2116DRL")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-583-8")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tps2116.pdf")
+				(field
+					(name "Description") "Leistungsumschalter 2:1 mit Prioritäts-/Handbetrieb, 1,6–5,5 V, Rückstromsperre, SOT-583 (DRL)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "VOUT")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "VIN1")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "PR1")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "MODE")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "VIN2")
+					(type "power_in")
+				)
+				(pin
+					(num "7")
+					(name "VOUT")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "ST")
+					(type "open_collector")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Jumper")
+			(uri "${KICAD10_SYMBOL_DIR}/Jumper.kicad_sym")
+		)
+		(library
+			(logical "kopfhoerer")
+			(uri "${KIPRJMOD}/kopfhoerer.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "CC1")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A5")
+				(pinfunction "CC1_A5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "CC2")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B5")
+				(pinfunction "CC2_B5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "DAEMPF_L")
+			(class "Default")
+			(node
+				(ref "C29")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R49")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C26")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C27")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A1")
+				(pinfunction "GND_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A12")
+				(pinfunction "GND_A12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B1")
+				(pinfunction "GND_B1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B12")
+				(pinfunction "GND_B12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "SH")
+				(pinfunction "SHIELD_SH")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R32")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R44")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R45")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R49")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP14")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "9")
+				(pinfunction "EP_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "5")
+			(name "HP_GND")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "HP_L")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "LADER_ISET")
+			(class "Default")
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "2")
+				(pinfunction "ISET_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "LADER_STAT")
+			(class "Default")
+			(node
+				(ref "J6")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP16")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "5")
+				(pinfunction "STAT_5")
+				(pintype "open_collector")
+			)
+		)
+		(net
+			(code "9")
+			(name "LADER_TMR")
+			(class "Default")
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "6")
+				(pinfunction "TMR_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "LADER_TS")
+			(class "Default")
+			(node
+				(ref "J6")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "LB7")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "3")
+				(pinfunction "TS_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "LADER_VIN")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP13")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "1")
+				(pinfunction "IN_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U8")
+				(pin "2")
+				(pinfunction "VOUT_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "7")
+				(pinfunction "VOUT_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "LADER_VSET")
+			(class "Default")
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "7")
+				(pinfunction "VSET_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "TS_ERSATZ")
+			(class "Default")
+			(node
+				(ref "LB7")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R32")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "UM_PR1")
+			(class "Default")
+			(node
+				(ref "R43")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R44")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "4")
+				(pinfunction "PR1_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "15")
+			(name "VBAT_LADE")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP15")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "8")
+				(pinfunction "OUT_8")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "16")
+			(name "VBUS_L")
+			(class "Default")
+			(node
+				(ref "C27")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C29")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A4")
+				(pinfunction "VBUS_A4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A9")
+				(pinfunction "VBUS_A9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B4")
+				(pinfunction "VBUS_B4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B9")
+				(pinfunction "VBUS_B9")
+				(pintype "passive")
+			)
+			(node
+				(ref "R45")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "6")
+				(pinfunction "VIN2_6")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "17")
+			(name "VBUS_R")
+			(class "Default")
+			(node
+				(ref "C26")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "R43")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "3")
+				(pinfunction "VIN1_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U8")
+				(pin "5")
+				(pinfunction "MODE_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "18")
+			(name "unconnected-(J1-D+-PadA6)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A6")
+				(pinfunction "D+_A6")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "19")
+			(name "unconnected-(J1-D+-PadB6)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B6")
+				(pinfunction "D+_B6")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "20")
+			(name "unconnected-(J1-D--PadA7)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A7")
+				(pinfunction "D-_A7")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "21")
+			(name "unconnected-(J1-D--PadB7)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B7")
+				(pinfunction "D-_B7")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "22")
+			(name "unconnected-(J1-SBU1-PadA8)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A8")
+				(pinfunction "SBU1_A8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "23")
+			(name "unconnected-(J1-SBU2-PadB8)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B8")
+				(pinfunction "SBU2_B8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "24")
+			(name "unconnected-(U8-ST-Pad8)")
+			(class "Default")
+			(node
+				(ref "U8")
+				(pin "8")
+				(pinfunction "ST_8")
+				(pintype "open_collector+no_connect")
+			)
+		)
+	)
+)

@@ -1,0 +1,18 @@
+{
+ "platine": "L",
+ "sorten": 15,
+ "basic": 8,
+ "extended": 7,
+ "extended_lcsc": [
+  "C160402",
+  "C160406",
+  "C165948",
+  "C193402",
+  "C23016",
+  "C3235557",
+  "C5189434"
+ ],
+ "positionen": 21,
+ "teile_usd_je_platine": 2.63,
+ "stand_preise": "2026-10-28"
+}

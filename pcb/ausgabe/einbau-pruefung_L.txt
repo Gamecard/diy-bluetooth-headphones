@@ -1,0 +1,17 @@
+Ringplatine 102.80 × 119.80 mm (Außenellipse Y ±51.4 / Z ±59.9, Innenloch r 28.0), Fläche 7208 mm², Dicke 1.6 mm, Unterseite bei CAD X −105.8
+OK     ≥ 70 × 70 mm -> JLC bestückt ohne Fertigungsränder (LIESMICH §2.1)
+OK     Außenkontur in der Muschel-Innenwand 51.9/60.4: kleinste Luft 0.50 mm (Soll 0,5)
+OK     Innenloch r 28.0 um den Treiberhalter-Ring r 27.1: 0.9 mm Luft
+      Steckrand der Schallwand (innen 50.5/59.0): Platine liegt auf ≥ 0.9 mm Breite auf (Platinenkante 51.4/59.9)
+OK     Unterseite: keine Testpads/Lötbrücken im 2.0-mm-Band an der Außenkante (kleinster Abstand 11.34 mm)
+OK     J1 bei Y = -0.00 (Soll +0.0), Drehung 0° (Achse −Z wie CAD-Loch)
+      Front Z -60.20, Platinenkante Z -59.90 -> +0.30 mm über die Kante (Mitte); Kupfer 1.19 mm innen
+OK           USB-C-Mund 0,3 mm über die Kante (bündig mit der Muschelöffnung)
+OK           J1: Kupfer–Kante ≥ 0.3 mm (1.19)
+OK     Bohrung H1 M2 bei (Y -27.0, Z +43.0): 6.2 mm von der Außenkontur (≥ 6.0), 22.8 mm vom Innenloch, kupferfrei Ø 5.0
+OK     Bohrung H2 M2 bei (Y -40.0, Z -22.0): 7.3 mm von der Außenkontur (≥ 6.0), 17.7 mm vom Innenloch, kupferfrei Ø 5.0
+OK     Bohrung H3 M2 bei (Y +40.0, Z -22.0): 7.3 mm von der Außenkontur (≥ 6.0), 17.7 mm vom Innenloch, kupferfrei Ø 5.0
+OK     Stecker J6 bei (Y -14.0, Z +47.0), Öffnung nach (+0, +1): Gegenstecker-Gasse 3.0 mm endet 23.01 mm vor dem Innenloch, 2.11 mm vor der Außenkante
+OK     Stecker J5 bei (Y -14.0, Z -34.5), Öffnung nach (+0, +1): Gegenstecker-Gasse 3.0 mm endet 2.59 mm vor dem Innenloch, 21.76 mm vor der Außenkante
+OK     Bauhöhe über der Oberseite: max. 3.30 mm (J1) ≤ 14.0 mm; weitere: J6 2.95, J5 2.95, D1 1.10
+OK     Einseitig bestückt: 21 Bestückungspositionen oben, unten 0 (keine); unten nur Testpads/Lötbrücken (Kupfer)

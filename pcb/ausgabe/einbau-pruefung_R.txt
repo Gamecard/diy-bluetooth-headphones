@@ -1,0 +1,45 @@
+Ringplatine 102.80 × 119.80 mm (Außenellipse Y ±51.4 / Z ±59.9, Innenloch r 28.0), Fläche 7208 mm², Dicke 1.6 mm, Unterseite bei CAD X +105.8
+OK     ≥ 70 × 70 mm -> JLC bestückt ohne Fertigungsränder (LIESMICH §2.1)
+OK     Außenkontur in der Muschel-Innenwand 51.9/60.4: kleinste Luft 0.50 mm (Soll 0,5)
+OK     Innenloch r 28.0 um den Treiberhalter-Ring r 27.1: 0.9 mm Luft
+      Steckrand der Schallwand (innen 50.5/59.0): Platine liegt auf ≥ 0.9 mm Breite auf (Platinenkante 51.4/59.9)
+OK     Unterseite: keine Testpads/Lötbrücken im 2.0-mm-Band an der Außenkante (kleinster Abstand 6.32 mm)
+OK     SW3 bei Y = -29.00 (Soll -29.0), Drehung 0° (Achse −Z wie CAD-Loch)
+      Kupfer 0.20 mm innen; Stößelspitze (Y -29.00, Z -47.70) = -1.75 mm über die Kante (+ = ragt hinaus)
+OK           SW3: Kupfer–Kante ≥ 0.2 mm (0.20)
+OK     SW1 bei Y = -20.00 (Soll -20.0), Drehung 0° (Achse −Z wie CAD-Loch)
+      Kupfer 0.21 mm innen; Stößelspitze (Y -20.00, Z -54.25) = -0.93 mm über die Kante (+ = ragt hinaus)
+OK           SW1: Kupfer–Kante ≥ 0.2 mm (0.21)
+OK     SW4 bei Y = -11.00 (Soll -11.0), Drehung 0° (Achse −Z wie CAD-Loch)
+      Kupfer 0.21 mm innen; Stößelspitze (Y -11.00, Z -58.19) = -0.32 mm über die Kante (+ = ragt hinaus)
+OK           SW4: Kupfer–Kante ≥ 0.2 mm (0.21)
+OK     J9 bei Y = +0.00 (Soll +0.0), Drehung 0° (Achse −Z wie CAD-Loch)
+      Front Z -60.20, Platinenkante Z -59.90 -> +0.30 mm über die Kante (Mitte); Kupfer 1.19 mm innen
+OK           USB-C-Mund 0,3 mm über die Kante (bündig mit der Muschelöffnung)
+OK           J9: Kupfer–Kante ≥ 0.3 mm (1.19)
+OK     SW5 bei Y = +11.00 (Soll +11.0), Drehung 0° (Achse −Z wie CAD-Loch)
+      Kupfer 0.21 mm innen; Stößelspitze (Y +11.00, Z -58.19) = -0.32 mm über die Kante (+ = ragt hinaus)
+OK           SW5: Kupfer–Kante ≥ 0.2 mm (0.21)
+OK     D2 bei Y = +18.00 (Soll +18.0), Drehung 180° (Achse −Z wie CAD-Loch)
+      Front Z -55.42, Platinenkante Z -56.11 -> -0.69 mm über die Kante (Mitte); Kupfer 0.76 mm innen
+OK           LED: Linsen-Ecke bündig mit der gekrümmten Kante, Mitte 0.69 mm innen, nichts ragt über die Kante
+OK           D2: Kupfer–Kante ≥ 0.3 mm (0.76)
+OK     SW2 bei Y = +26.00 (Soll +26.0), Drehung 0° (Achse −Z wie CAD-Loch)
+      Kupfer 0.21 mm innen; Stößelspitze (Y +26.00, Z -50.39) = -1.28 mm über die Kante (+ = ragt hinaus)
+OK           SW2: Kupfer–Kante ≥ 0.2 mm (0.21)
+OK     BT1058: Mitte (Y +18.58, Z +39.85) auf dem Strahl 65°, Längsachse 55.0° (KiCad -35.0°), Antenne nach außen
+OK           Antennenende 0.49 mm vor der Außenkante (DB ≤ 0,5), Ecken 0.08/0.06 mm (Kompromiss: Ring ohne Ecke – Längsseite nicht an einer zweiten Kante)
+OK           Modul-Pads 1.19 mm vor dem Innenloch (Kupfer–Kante ≥ 0,3)
+OK           Antenne weg vom Treibermagneten: Antennenmitte 54.7 mm von der Muschelmitte (Ring r 27.1)
+OK           Antenne weg von Metall: nächste Schraube M2 52.2 mm von der Antennenmitte
+OK           Antennen-Sperrbereich (Modulbreite + 2 × 5 mm, Antennenlinie bis über die Kante) kupferfrei auf allen Lagen: frei
+OK     HF-Leitung U1.51 -> J8: 2 Segmente, 1.24 mm / Spalt 0.2 mm = 49.9 Ω über GND (B.Cu), ε_eff 2.83, Länge 5.9 mm
+OK     Bohrung H1 M2 bei (Y -27.0, Z +43.0): 6.2 mm von der Außenkontur (≥ 6.0), 22.8 mm vom Innenloch, kupferfrei Ø 5.0
+OK     Bohrung H2 M2 bei (Y -40.0, Z -22.0): 7.3 mm von der Außenkontur (≥ 6.0), 17.7 mm vom Innenloch, kupferfrei Ø 5.0
+OK     Bohrung H3 M2 bei (Y +40.0, Z -22.0): 7.3 mm von der Außenkontur (≥ 6.0), 17.7 mm vom Innenloch, kupferfrei Ø 5.0
+OK     Stecker J7 bei (Y -14.0, Z +47.0), Öffnung nach (+0, +1): Gegenstecker-Gasse 3.0 mm endet 23.01 mm vor dem Innenloch, 2.11 mm vor der Außenkante
+OK     Stecker J4 bei (Y +34.1, Z +8.0), Öffnung nach (-1, +0): Gegenstecker-Gasse 3.0 mm endet 0.52 mm vor dem Innenloch, 19.24 mm vor der Außenkante
+OK     Stecker J3 bei (Y +34.8, Z -1.5), Öffnung nach (-1, +0): Gegenstecker-Gasse 3.0 mm endet 0.73 mm vor dem Innenloch, 19.51 mm vor der Außenkante
+OK     Stecker J2 bei (Y +34.8, Z -13.5), Öffnung nach (-1, +0): Gegenstecker-Gasse 3.0 mm endet 0.43 mm vor dem Innenloch, 18.24 mm vor der Außenkante
+OK     Bauhöhe über der Oberseite: max. 4.00 mm (J2) ≤ 14.0 mm; weitere: SW5 3.30, SW4 3.30, SW3 3.30
+OK     Einseitig bestückt: 82 Bestückungspositionen oben, unten 0 (keine); unten nur Testpads/Lötbrücken (Kupfer)

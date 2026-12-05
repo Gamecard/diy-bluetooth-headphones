@@ -1,0 +1,327 @@
+{
+ "stand": "01.12.2026",
+ "entwurf": "Entwurf 6 (Ringplatinen, 2 Lagen, USB-C rechts mit USB-Audio)",
+ "einheit": "mm, CAD-Weltsystem: rechte Muschel +X (Kappe), linke Muschel Spiegelbild X -> -X; Y vorne +, Z oben +",
+ "einbau_matrix_step": {
+  "R": [
+   0,
+   0,
+   1,
+   105.8,
+   1,
+   0,
+   0,
+   -100.0,
+   0,
+   1,
+   0,
+   69.0
+  ],
+  "L": [
+   0,
+   0,
+   -1,
+   -105.8,
+   -1,
+   0,
+   0,
+   100.0,
+   0,
+   1,
+   0,
+   69.0
+  ],
+  "hinweis": "Zeilenweise 3x4 (Welt-X/Y/Z = Matrix * STEP-Punkt + Spalte 4); unverändert gegenüber Entwurf 4"
+ },
+ "platine": {
+  "aussen_ellipse_halbachsen_YZ": [
+   51.4,
+   59.9
+  ],
+  "innenloch_r": 28.0,
+  "mitte_YZ": [
+   0.0,
+   0.0
+  ],
+  "dicke": 1.6,
+  "unterseite_X": {
+   "R": 105.8,
+   "L": -105.8
+  },
+  "oberseite_X": {
+   "R": 107.39999999999999,
+   "L": -107.39999999999999
+  },
+  "steckrand_unterseite_frei_band": 2.0,
+  "bauhoehe_max_erlaubt": 14.0
+ },
+ "L": {
+  "bohrungen_M2": {
+   "H1": {
+    "Y": -27.0,
+    "Z": 43.0,
+    "bohrung_d": 2.2,
+    "kupferfrei_d": 5.0,
+    "X_unterseite": -105.8
+   },
+   "H2": {
+    "Y": -40.0,
+    "Z": -22.0,
+    "bohrung_d": 2.2,
+    "kupferfrei_d": 5.0,
+    "X_unterseite": -105.8
+   },
+   "H3": {
+    "Y": 40.0,
+    "Z": -22.0,
+    "bohrung_d": 2.2,
+    "kupferfrei_d": 5.0,
+    "X_unterseite": -105.8
+   }
+  },
+  "stecker": {
+   "J6": {
+    "Y": -14.0,
+    "Z": 47.0,
+    "X_oberkante": -110.35,
+    "hoehe": 2.95,
+    "oeffnung_richtung_YZ": [
+     0,
+     1
+    ],
+    "typ": "SM07B-SRSS-TB",
+    "gegenstecker_tiefe_ANNAHME": 3.0,
+    "kabel": "zur Kabeldurchführung Bügel (Rückwand Y −14, Z +48), Öffnung nach oben"
+   },
+   "J5": {
+    "Y": -14.0,
+    "Z": -34.5,
+    "X_oberkante": -110.35,
+    "hoehe": 2.95,
+    "oeffnung_richtung_YZ": [
+     0,
+     1
+    ],
+    "typ": "SM02B-SRSS-TB",
+    "gegenstecker_tiefe_ANNAHME": 3.0,
+    "kabel": "Treiber L, Kabel zur Mitte (Innenloch)"
+   }
+  },
+  "max_bauhoehe_ueber_oberseite": {
+   "hoehe": 3.3,
+   "teil": "J1",
+   "X_spitze": -110.7,
+   "hinweis": "Gehäusehöhe laut EasyEDA-Bibliothek; eingesteckte Kabel/Stecker nicht eingerechnet (JST PH/SH liegend: Gegenstecker gleich hoch)"
+  },
+  "usb_c_J1": {
+   "mund_Y": -0.0,
+   "mund_Z": -60.2,
+   "X_mitte": -109.03,
+   "rolle": "Reserve: nur Laden",
+   "mund_b_h": [
+    8.94,
+    3.26
+   ],
+   "ueberstand_ueber_platinenkante": 0.3,
+   "richtung": [
+    0,
+    -1
+   ],
+   "hinweis": "X_mitte ANNAHME: halbe Gehäusehöhe 3,26 mm"
+  }
+ },
+ "R": {
+  "bohrungen_M2": {
+   "H1": {
+    "Y": -27.0,
+    "Z": 43.0,
+    "bohrung_d": 2.2,
+    "kupferfrei_d": 5.0,
+    "X_unterseite": 105.8
+   },
+   "H2": {
+    "Y": -40.0,
+    "Z": -22.0,
+    "bohrung_d": 2.2,
+    "kupferfrei_d": 5.0,
+    "X_unterseite": 105.8
+   },
+   "H3": {
+    "Y": 40.0,
+    "Z": -22.0,
+    "bohrung_d": 2.2,
+    "kupferfrei_d": 5.0,
+    "X_unterseite": 105.8
+   }
+  },
+  "stecker": {
+   "J7": {
+    "Y": -14.0,
+    "Z": 47.0,
+    "X_oberkante": 110.35,
+    "hoehe": 2.95,
+    "oeffnung_richtung_YZ": [
+     0,
+     1
+    ],
+    "typ": "SM07B-SRSS-TB",
+    "gegenstecker_tiefe_ANNAHME": 3.0,
+    "kabel": "zur Kabeldurchführung Bügel (Rückwand Y −14, Z +48), Öffnung nach oben"
+   },
+   "J4": {
+    "Y": 34.1,
+    "Z": 8.0,
+    "X_oberkante": 110.35,
+    "hoehe": 2.95,
+    "oeffnung_richtung_YZ": [
+     -1,
+     0
+    ],
+    "typ": "SM02B-SRSS-TB",
+    "gegenstecker_tiefe_ANNAHME": 3.0,
+    "kabel": "Treiber R, Kabel zur Mitte (Innenloch)"
+   },
+   "J3": {
+    "Y": 34.8,
+    "Z": -1.5,
+    "X_oberkante": 110.35,
+    "hoehe": 2.95,
+    "oeffnung_richtung_YZ": [
+     -1,
+     0
+    ],
+    "typ": "SM02B-SRSS-TB",
+    "gegenstecker_tiefe_ANNAHME": 3.0,
+    "kabel": "NTC, Kabel zur Mitte in die Kappe"
+   },
+   "J2": {
+    "Y": 34.8,
+    "Z": -13.5,
+    "X_oberkante": 111.4,
+    "hoehe": 4.0,
+    "oeffnung_richtung_YZ": [
+     -1,
+     0
+    ],
+    "typ": "S2B-PH-SM4-TB",
+    "gegenstecker_tiefe_ANNAHME": 3.0,
+    "kabel": "Akku, Kabel zur Mitte in die Kappe"
+   }
+  },
+  "max_bauhoehe_ueber_oberseite": {
+   "hoehe": 4.0,
+   "teil": "J2",
+   "X_spitze": 111.4,
+   "hinweis": "Gehäusehöhe laut EasyEDA-Bibliothek; eingesteckte Kabel/Stecker nicht eingerechnet (JST PH/SH liegend: Gegenstecker gleich hoch)"
+  },
+  "tasten": {
+   "SW3": {
+    "funktion": "−",
+    "Y_soll": -29.0,
+    "stoessel_spitze_Y": -29.0,
+    "stoessel_spitze_Z": -47.702,
+    "X_mitte_ANNAHME": 109.05,
+    "ueberstand_ueber_platinenkante": -1.754,
+    "betaetigung": [
+     0,
+     -1
+    ],
+    "teil": "ALPS SKRTLAE010",
+    "gehaeusehoehe": 3.3
+   },
+   "SW1": {
+    "funktion": "PLAY",
+    "Y_soll": -20.0,
+    "stoessel_spitze_Y": -20.0,
+    "stoessel_spitze_Z": -54.248,
+    "X_mitte_ANNAHME": 109.05,
+    "ueberstand_ueber_platinenkante": -0.931,
+    "betaetigung": [
+     0,
+     -1
+    ],
+    "teil": "ALPS SKRTLAE010",
+    "gehaeusehoehe": 3.3
+   },
+   "SW4": {
+    "funktion": "+",
+    "Y_soll": -11.0,
+    "stoessel_spitze_Y": -11.0,
+    "stoessel_spitze_Z": -58.191,
+    "X_mitte_ANNAHME": 109.05,
+    "ueberstand_ueber_platinenkante": -0.321,
+    "betaetigung": [
+     0,
+     -1
+    ],
+    "teil": "ALPS SKRTLAE010",
+    "gehaeusehoehe": 3.3
+   },
+   "SW5": {
+    "funktion": "QUELLE",
+    "Y_soll": 11.0,
+    "stoessel_spitze_Y": 11.0,
+    "stoessel_spitze_Z": -58.191,
+    "X_mitte_ANNAHME": 109.05,
+    "ueberstand_ueber_platinenkante": -0.321,
+    "betaetigung": [
+     0,
+     -1
+    ],
+    "teil": "ALPS SKRTLAE010",
+    "gehaeusehoehe": 3.3
+   },
+   "SW2": {
+    "funktion": "PAIR",
+    "Y_soll": 26.0,
+    "stoessel_spitze_Y": 26.0,
+    "stoessel_spitze_Z": -50.391,
+    "X_mitte_ANNAHME": 108.075,
+    "ueberstand_ueber_platinenkante": -1.28,
+    "betaetigung": [
+     0,
+     -1
+    ],
+    "teil": "Panasonic EVQP7J01P",
+    "gehaeusehoehe": 1.35
+   }
+  },
+  "led_D2": {
+   "linse_Y": 18.0,
+   "linse_Z": -55.417,
+   "X_mitte": 108.15,
+   "abstrahlung": [
+    0,
+    -1
+   ],
+   "platinenkante_Z": -56.107,
+   "teil": "MHS110CRGBCT seitlich"
+  },
+  "modul_U1": {
+   "mitte_Y": 18.582,
+   "mitte_Z": 39.85,
+   "laengsachse_grad": 55.0,
+   "laenge": 26.9,
+   "breite": 13.0,
+   "hoehe": 2.2,
+   "antennenende_kantenabstand": 0.487,
+   "hinweis": "Antenne zeigt nach außen; im Gehäuse vor/neben der Antenne kein Metall"
+  },
+  "usb_c_J9": {
+   "mund_Y": 0.0,
+   "mund_Z": -60.2,
+   "X_mitte": 109.03,
+   "rolle": "Hauptbuchse: Laden + USB-Audio vom PC",
+   "mund_b_h": [
+    8.94,
+    3.26
+   ],
+   "ueberstand_ueber_platinenkante": 0.3,
+   "richtung": [
+    0,
+    -1
+   ],
+   "hinweis": "X_mitte ANNAHME: halbe Gehäusehöhe 3,26 mm"
+  }
+ }
+}

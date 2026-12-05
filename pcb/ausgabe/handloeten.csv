@@ -1,0 +1,3 @@
+Designator,Teil,Hersteller,Bezug,Pflicht/Option,Bemerkung
+J8,U.FL-R-SMT-1(80),Hirose,"LCSC C88374 (≈ 0,12 USD) – einzeln bestellen",Option (DNP),"Option externe Antenne, ab Werk NICHT bestückt; braucht 0-Ω-Umbau auf dem Modul (DB Note 9); Modul vorher auf externe Antenne umbauen lassen bzw. Feasycom-Sondermodul"
+U1,FSC-BT1058,Feasycom,feasystore.com (kein LCSC-Teil),Pflicht,"kein LCSC-Teil: feasystore.com, von Hand löten (Stempel-Pads 1 mm)"

@@ -1,0 +1,110 @@
+* s3_L_nur
+.options method=gear reltol=2e-3 abstol=1e-9 vntol=1e-5 itl4=300 gmin=1e-11
+* Kondensator mit DC-Bias-Abschlag
+.subckt cb n m C0=1u vk=8
+C1 n m q = '{C0}*{vk}*atan(v(n,m)/{vk})'
+.ends
+.model SWM SW(Vt=0.5 Vh=0.1 Ron=1m Roff=100Meg)
+.model DSCH D(Is=2.7e-6 N=1.1 Rs=0.1 Cjo=60p)
+* ---------- Quellen ----------
+Vhr hr0 0 PWL(0 0 0.06 0)
+Vsr sr 0 PWL(0 0 0.06 0)
+Shr hr0 hr sr 0 SWM
+Rhr hr h1r 0.2
+Lhr h1r h2r 1e-06
+Vimr h2r vr 0
+Vhl hl0 gl PWL(0 0 0.005 0 0.006 5 0.06 5)
+Vsl sl gl PWL(0 0 0.005 0 0.00502 1 0.06 1)
+Shl hl0 hl sl gl SWM
+Rhl hl h1l 0.2
+Lhl h1l h2l 1e-06
+Viml h2l vl 0
+* ---------- Platine R: J9 VBUS_R ----------
+Btvs3 vr 0 I = (v(vr)>6.7 ? (v(vr)-6.7)/0.12 : 0) + (v(vr)<-0.8 ? (v(vr)+0.8)/0.1 : 0)
+R42 vr 0 10k
+Cp1 vr 0 100p
+Xcdr vr dr cb C0=4.7e-06 vk=8
+Rdr dr 0 1
+Cp2 vl gl 100p
+Xcdl vl dl cb C0=4.7e-06 vk=8
+Rdl dl gl 1
+Xc25 vchg 0 cb C0=1u vk=8.0
+Rlb1 vr vchg 10.0
+
+R36 vchg 0 100k
+Bmod vchg 0 I = 0.03*min(1,max(0,(v(vchg)-3.0)/0.5))
+Rd5 vr vr5 2.2
+Dd5 vr5 vamp DSCH
+Rl5 vamp vr 400k
+Dd4 vsys vamp DSCH
+Rl4 vsys vamp 400k
+Xc19 vamp 0 cb C0=1u vk=8.0
+Xc20 vamp 0 cb C0=1u vk=8.0
+Bamp vamp 0 I = 0.015*min(1,max(0,(v(vamp)-1.5)/0.5))
+* Akku, Verpolschutz Q4, Last
+Vb vb0 0 3.9
+Rbat vb0 cellp 0.25
+Rq4 cellp vbat 0.06
+Cbat vbat 0 10u
+Bldo vbat 0 I = 0.002
+Bsw vbat vsys I = ((time>=-1.0 && time<0.02)?1:0)*(v(vbat)-v(vsys))/0.08
+Cvsys vsys 0 12u
+Bqod vsys 0 I = (1-((time>=-1.0 && time<0.02)?1:0))*v(vsys)/250
+Bbm vsys 0 I = 0.015*(v(vchg)<3.0?1:0)*min(1,max(0,(v(vsys)-2.3)/0.3))
+* Leiterbahn VBUS_R J9 -> J7, Kabelader 7
+Rtrr vr vr7 0.113
+Rw7 vr7 w7 0.17500000000000002
+Lw7 w7 cl7 3.5e-07
+* ---------- Platine L ----------
+Rtrl cl7 u1 0.102
+Xc26 u1 gl cb C0=1u vk=8.0
+R43 u1 pr1 33000.0
+R44 pr1 gl 10k
+Btvs1 vl gl I = (v(vl,gl)>6.7 ? (v(vl,gl)-6.7)/0.12 : 0) + (v(vl,gl)<-0.8 ? (v(vl,gl)+0.8)/0.1 : 0)
+R40 vl gl 10k
+Xc27 vl gl cb C0=1u vk=8.0
+* U8 TPS2116 (gemittelt): PR1-Komparator mit Hysterese, break-before-make, Ron
+BS  ls1 0 I = -1n*1e5*( (((v(pr1,gl)>1.0) || (v(ls1)>0.01 && v(pr1,gl)>=0.95))?1:0)*(1-v(ls1)) - ((v(pr1,gl)<0.95)?1:0)*v(ls1) )
+Cls1 ls1 0 1n
+Bd1 d1 0 V = (v(ls1)>0.5 || v(vl,gl)<1.6) ? 1 : 0
+Bd2 d2 0 V = (v(ls1)<0.5 && v(vl,gl)>=1.6) ? 1 : 0
+Rf1 d1 f1 9523.81
+Cf1 f1 0 1n
+Rf2 d2 f2 9523.81
+Cf2 f2 0 1n
+Bc1 u1 lv I = (v(f1)>0.7?1:0)*max(0,v(u1,gl)-v(lv,gl))/0.037
+Bc2 vl lv I = (v(f2)>0.7?1:0)*max(0,v(vl,gl)-v(lv,gl))/0.037
+Rlv lv gl 1Meg
+Xc1 lv gl cb C0=1u vk=8.0
+* U5 BQ25172 (gemittelt): Schlafschwelle VIN-VOUT, Konstantstrom ISET
+BA  act 0 I = -1n*1e5*( (((v(lv,gl)-v(co,gl)>0.175 || (v(act)>0.01 && v(lv,gl)-v(co,gl)>=0.1)) && v(lv,gl)>3.5)?1:0)*(1-v(act)) - ((v(lv,gl)-v(co,gl)<0.1 || v(lv,gl)<3.3)?1:0)*v(act) )
+Cact act 0 1n
+Bichg ic 0 V = v(act)*0.08
+Bchg lv co I = v(ic)
+Bqch lv gl I = v(act)*0.001
+Xc2 co gl cb C0=1u vk=8.0
+Rco co gl 1Meg
+* VBAT_LADE: Bahn L, Kabelader 3, Bahn R -> VBAT hinter Q4
+Rbl co b3l 0.109
+Rw3 b3l w3 0.17500000000000002
+Lw3 w3 b3r 3.5e-07
+Rbr b3r vbat 0.11
+* GND-Ader 4 (L-GND <-> R-GND)
+Rw4 gl 0 0.17700000000000002
+Rlk1 vr 0 100Meg
+Rlk2 vl gl 100Meg
+Rlk3 vamp 0 100Meg
+Rlk4 vsys 0 100Meg
+Rlk5 u1 gl 100Meg
+Rlk6 cl7 gl 100Meg
+Rlk7 b3l gl 100Meg
+Rlk8 b3r 0 100Meg
+Rlk9 ls1 0 100Meg
+.ic v(vbat)=3.9 v(cellp)=3.9 v(vsys)=3.9 v(vamp)=3.6
+.tran 5e-06 0.06 0 5e-06 uic
+.control
+run
+set wr_vecnames
+wrdata s3_L_nur.dat v(vr) v(vl,gl) v(u1,gl) v(pr1,gl) v(lv,gl) v(co,gl) v(vbat) v(vamp) v(vsys) v(vchg) v(ic) i(Vimr) i(Viml) v(act) v(ls1) v(gl) v(b3r)
+.endc
+.end

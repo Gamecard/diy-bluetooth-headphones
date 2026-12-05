@@ -1,0 +1,12 @@
+Platine 102.9 × 119.9 mm (Kontur inkl. Linienbreite)
+Beide Richtungen ≥ 70 mm – JLC braucht keine Ränder.
+
+Kante oben:
+  U1       FSC-BT1058                   Seite oben  Abstand 0.41 mm
+
+Kante unten:
+  J9       USB-C                        Seite oben  Abstand 0.48 mm  !! STECKER
+  SW4      Lauter                       Seite oben  Abstand 1.90 mm
+  SW5      Quelle                       Seite oben  Abstand 1.90 mm
+
+Kein Bauteil zu nah an einer Rand-Kante. ✓

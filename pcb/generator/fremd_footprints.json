@@ -1,0 +1,1807 @@
+{
+ "JLC_R0603": {
+  "lcsc": "C25804",
+  "hoehe": 0.45,
+  "bemerkung": "Chip-Widerstand 0603 (alle UNI-ROYAL 0603WAF… nutzen dasselbe Lötbild)",
+  "pads": [
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 0.7532,
+    "y": 0.0,
+    "sx": 0.8065,
+    "sy": 0.864,
+    "tht": false
+   },
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": -0.7532,
+    "y": 0.0,
+    "sx": 0.8065,
+    "sy": 0.864,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.0,
+   "y": 0.0,
+   "b": 0.81,
+   "t": 1.62,
+   "dreh": "0,0,90"
+  }
+ },
+ "JLC_C0603": {
+  "lcsc": "C14663",
+  "hoehe": 0.9,
+  "bemerkung": "MLCC 0603 (alle verwendeten 0603-Kondensatoren)",
+  "pads": [
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 0.7,
+    "y": 0.0,
+    "sx": 0.8,
+    "sy": 0.9,
+    "tht": false
+   },
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": -0.7,
+    "y": 0.0,
+    "sx": 0.8,
+    "sy": 0.9,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": -0.497,
+   "y": 0.127,
+   "b": 1.6,
+   "t": 0.8,
+   "dreh": "0,0,0"
+  }
+ },
+ "JLC_USB-C_HRO_TYPE-C-31-M-12": {
+  "lcsc": "C165948",
+  "hoehe": 3.3,
+  "bemerkung": "HRO TYPE-C-31-M-12, USB-C liegend 16P",
+  "pads": [
+   {
+    "nummer": "B8",
+    "form": "rect",
+    "x": -1.75,
+    "y": -2.4741,
+    "sx": 0.3,
+    "sy": 1.3,
+    "tht": false
+   },
+   {
+    "nummer": "A5",
+    "form": "rect",
+    "x": -1.2499,
+    "y": -2.4741,
+    "sx": 0.3,
+    "sy": 1.3,
+    "tht": false
+   },
+   {
+    "nummer": "B7",
+    "form": "rect",
+    "x": -0.75,
+    "y": -2.4742,
+    "sx": 0.3,
+    "sy": 1.3,
+    "tht": false
+   },
+   {
+    "nummer": "A6",
+    "form": "rect",
+    "x": -0.2499,
+    "y": -2.4741,
+    "sx": 0.3,
+    "sy": 1.3,
+    "tht": false
+   },
+   {
+    "nummer": "A7",
+    "form": "rect",
+    "x": 0.2499,
+    "y": -2.4742,
+    "sx": 0.3,
+    "sy": 1.3,
+    "tht": false
+   },
+   {
+    "nummer": "B6",
+    "form": "rect",
+    "x": 0.7501,
+    "y": -2.4741,
+    "sx": 0.3,
+    "sy": 1.3,
+    "tht": false
+   },
+   {
+    "nummer": "A8",
+    "form": "rect",
+    "x": 1.2497,
+    "y": -2.4741,
+    "sx": 0.3,
+    "sy": 1.3,
+    "tht": false
+   },
+   {
+    "nummer": "B5",
+    "form": "rect",
+    "x": 1.7501,
+    "y": -2.4741,
+    "sx": 0.3,
+    "sy": 1.3,
+    "tht": false
+   },
+   {
+    "nummer": "A1+B12",
+    "form": "circle",
+    "x": -3.1999,
+    "y": -2.4741,
+    "sx": 0.6,
+    "sy": 0.6,
+    "tht": false
+   },
+   {
+    "nummer": "B1+A12",
+    "form": "circle",
+    "x": 3.2001,
+    "y": -2.4741,
+    "sx": 0.6,
+    "sy": 0.6,
+    "tht": false
+   },
+   {
+    "nummer": "B4+A9",
+    "form": "circle",
+    "x": 2.4003,
+    "y": -2.4741,
+    "sx": 0.6,
+    "sy": 0.6,
+    "tht": false
+   },
+   {
+    "nummer": "A4+B9",
+    "form": "circle",
+    "x": -2.4,
+    "y": -2.4741,
+    "sx": 0.6,
+    "sy": 0.6,
+    "tht": false
+   },
+   {
+    "nummer": "SH",
+    "form": "oval",
+    "x": 4.3251,
+    "y": 2.4741,
+    "sx": 1.2,
+    "sy": 1.8,
+    "tht": true,
+    "bohrung": [
+     0.8,
+     1.2
+    ]
+   },
+   {
+    "nummer": "SH",
+    "form": "oval",
+    "x": 4.3251,
+    "y": -1.7057,
+    "sx": 1.2,
+    "sy": 2.0,
+    "tht": true,
+    "bohrung": [
+     0.8,
+     1.5
+    ]
+   },
+   {
+    "nummer": "SH",
+    "form": "oval",
+    "x": -4.3251,
+    "y": -1.7057,
+    "sx": 1.2,
+    "sy": 2.0,
+    "tht": true,
+    "bohrung": [
+     0.8,
+     1.5
+    ]
+   },
+   {
+    "nummer": "SH",
+    "form": "oval",
+    "x": -4.3251,
+    "y": 2.4741,
+    "sx": 1.2,
+    "sy": 1.8,
+    "tht": true,
+    "bohrung": [
+     0.8,
+     1.2
+    ]
+   }
+  ],
+  "loecher": [
+   {
+    "x": -2.8999,
+    "y": -1.2056,
+    "d": 0.6
+   },
+   {
+    "x": 2.8999,
+    "y": -1.2056,
+    "d": 0.6
+   }
+  ],
+  "umriss": {
+   "x": 0.0,
+   "y": 1.1,
+   "b": 8.94,
+   "t": 7.9,
+   "dreh": "0,0,180"
+  }
+ },
+ "JLC_D_SMF_SOD-123FL": {
+  "lcsc": "C193402",
+  "hoehe": 1.1,
+  "bemerkung": "SMF (SOD-123FL), Pad 1 = Kathode",
+  "pads": [
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 1.635,
+    "y": 0.0,
+    "sx": 1.2,
+    "sy": 1.2,
+    "tht": false
+   },
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": -1.635,
+    "y": 0.0,
+    "sx": 1.2,
+    "sy": 1.2,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.1016,
+   "y": 0.0,
+   "b": 3.6,
+   "t": 1.8,
+   "dreh": "0,0,180"
+  }
+ },
+ "JLC_SOT-23-6_USBLC6": {
+  "lcsc": "C7519",
+  "hoehe": 1.45,
+  "bemerkung": "USBLC6-2SC6 SOT-23-6",
+  "pads": [
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": -0.95,
+    "y": 1.1491,
+    "sx": 0.532,
+    "sy": 1.072,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 0.0,
+    "y": 1.1491,
+    "sx": 0.532,
+    "sy": 1.072,
+    "tht": false
+   },
+   {
+    "nummer": "3",
+    "form": "rect",
+    "x": 0.95,
+    "y": 1.1491,
+    "sx": 0.532,
+    "sy": 1.072,
+    "tht": false
+   },
+   {
+    "nummer": "4",
+    "form": "rect",
+    "x": 0.95,
+    "y": -1.1491,
+    "sx": 0.532,
+    "sy": 1.072,
+    "tht": false
+   },
+   {
+    "nummer": "5",
+    "form": "rect",
+    "x": 0.0,
+    "y": -1.1491,
+    "sx": 0.532,
+    "sy": 1.072,
+    "tht": false
+   },
+   {
+    "nummer": "6",
+    "form": "rect",
+    "x": -0.95,
+    "y": -1.1491,
+    "sx": 0.532,
+    "sy": 1.072,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.8382,
+   "y": 0.9652,
+   "b": 2.8,
+   "t": 2.8794,
+   "dreh": "0,0,90"
+  }
+ },
+ "JLC_SOT-23-6_TPS22917": {
+  "lcsc": "C2681320",
+  "hoehe": 1.45,
+  "bemerkung": "TPS22917DBVR SOT-23-6",
+  "pads": [
+   {
+    "nummer": "3",
+    "form": "rect",
+    "x": 1.3501,
+    "y": -0.95,
+    "sx": 1.1,
+    "sy": 0.6,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 1.3501,
+    "y": -0.0,
+    "sx": 1.1,
+    "sy": 0.6,
+    "tht": false
+   },
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": 1.3501,
+    "y": 0.95,
+    "sx": 1.1,
+    "sy": 0.6,
+    "tht": false
+   },
+   {
+    "nummer": "6",
+    "form": "rect",
+    "x": -1.35,
+    "y": 0.95,
+    "sx": 1.1,
+    "sy": 0.6,
+    "tht": false
+   },
+   {
+    "nummer": "5",
+    "form": "rect",
+    "x": -1.35,
+    "y": -0.0,
+    "sx": 1.1,
+    "sy": 0.6,
+    "tht": false
+   },
+   {
+    "nummer": "4",
+    "form": "rect",
+    "x": -1.35,
+    "y": -0.95,
+    "sx": 1.1,
+    "sy": 0.6,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.0,
+   "y": 0.0001,
+   "b": 2.8127,
+   "t": 2.9,
+   "dreh": "0,0,180"
+  }
+ },
+ "JLC_SOT-23-5_TPS7A02": {
+  "lcsc": "C3747031",
+  "hoehe": 1.45,
+  "bemerkung": "TPS7A0230PDBVR SOT-23-5",
+  "pads": [
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 1.1001,
+    "y": 0.0,
+    "sx": 1.0,
+    "sy": 0.6,
+    "tht": false
+   },
+   {
+    "nummer": "3",
+    "form": "rect",
+    "x": 1.1001,
+    "y": -0.9499,
+    "sx": 1.0001,
+    "sy": 0.6,
+    "tht": false
+   },
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": 1.1,
+    "y": 0.9499,
+    "sx": 1.0,
+    "sy": 0.6,
+    "tht": false
+   },
+   {
+    "nummer": "4",
+    "form": "rect",
+    "x": -1.1,
+    "y": -0.95,
+    "sx": 1.0,
+    "sy": 0.6,
+    "tht": false
+   },
+   {
+    "nummer": "5",
+    "form": "rect",
+    "x": -1.1,
+    "y": 0.95,
+    "sx": 1.0,
+    "sy": 0.6,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.0,
+   "y": 0.0,
+   "b": 2.9,
+   "t": 2.9,
+   "dreh": "0,0,90"
+  }
+ },
+ "JLC_SOT-23-3": {
+  "lcsc": "C8545",
+  "hoehe": 1.1,
+  "bemerkung": "2N7002 SOT-23 (1 G, 2 S, 3 D)",
+  "pads": [
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": 1.0,
+    "y": 0.95,
+    "sx": 1.0,
+    "sy": 0.65,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 1.0,
+    "y": -0.95,
+    "sx": 1.0,
+    "sy": 0.65,
+    "tht": false
+   },
+   {
+    "nummer": "3",
+    "form": "rect",
+    "x": -1.0,
+    "y": 0.0,
+    "sx": 1.0,
+    "sy": 0.65,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": -861.568,
+   "y": -843.28,
+   "b": 2.5,
+   "t": 2.9,
+   "dreh": "0,0,180"
+  }
+ },
+ "JLC_SOT-23-3_AO3401A": {
+  "lcsc": "C15127",
+  "hoehe": 1.1,
+  "bemerkung": "AO3401A P-MOSFET SOT-23 (1 G, 2 S, 3 D)",
+  "pads": [
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 1.15,
+    "y": -0.95,
+    "sx": 1.0,
+    "sy": 0.8,
+    "tht": false
+   },
+   {
+    "nummer": "3",
+    "form": "rect",
+    "x": -1.15,
+    "y": -0.0,
+    "sx": 1.0,
+    "sy": 0.8,
+    "tht": false
+   },
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": 1.15,
+    "y": 0.9501,
+    "sx": 1.0,
+    "sy": 0.8,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.0,
+   "y": 0.0001,
+   "b": 2.5056,
+   "t": 2.9,
+   "dreh": "0,0,180"
+  }
+ },
+ "JLC_WSON-8_2x2_BQ25172": {
+  "lcsc": "C5189434",
+  "hoehe": 0.8,
+  "bemerkung": "BQ25172DSGR WSON-8 2 x 2, Pad 9 = EP",
+  "pads": [
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": -0.95,
+    "y": -0.75,
+    "sx": 0.521,
+    "sy": 0.25,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": -0.95,
+    "y": -0.25,
+    "sx": 0.521,
+    "sy": 0.25,
+    "tht": false
+   },
+   {
+    "nummer": "3",
+    "form": "rect",
+    "x": -0.95,
+    "y": 0.25,
+    "sx": 0.521,
+    "sy": 0.25,
+    "tht": false
+   },
+   {
+    "nummer": "4",
+    "form": "rect",
+    "x": -0.95,
+    "y": 0.75,
+    "sx": 0.521,
+    "sy": 0.25,
+    "tht": false
+   },
+   {
+    "nummer": "5",
+    "form": "rect",
+    "x": 0.95,
+    "y": 0.75,
+    "sx": 0.521,
+    "sy": 0.25,
+    "tht": false
+   },
+   {
+    "nummer": "6",
+    "form": "rect",
+    "x": 0.95,
+    "y": 0.25,
+    "sx": 0.521,
+    "sy": 0.25,
+    "tht": false
+   },
+   {
+    "nummer": "7",
+    "form": "rect",
+    "x": 0.95,
+    "y": -0.25,
+    "sx": 0.521,
+    "sy": 0.25,
+    "tht": false
+   },
+   {
+    "nummer": "8",
+    "form": "rect",
+    "x": 0.95,
+    "y": -0.75,
+    "sx": 0.521,
+    "sy": 0.25,
+    "tht": false
+   },
+   {
+    "nummer": "9",
+    "form": "rect",
+    "x": 0.0,
+    "y": 0.0,
+    "sx": 0.9,
+    "sy": 1.6,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.0,
+   "y": 0.0,
+   "b": 2.02,
+   "t": 2.0,
+   "dreh": "0,0,0"
+  }
+ },
+ "JLC_WQFN-20_4x4_TPA6130A2": {
+  "lcsc": "C130046",
+  "hoehe": 0.8,
+  "bemerkung": "TPA6130A2RTJR WQFN-20 4 x 4, Pad 21 = EP",
+  "pads": [
+   {
+    "nummer": "1",
+    "form": "oval",
+    "x": -2.0,
+    "y": -1.0,
+    "sx": 0.8,
+    "sy": 0.28,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "oval",
+    "x": -2.0,
+    "y": -0.4999,
+    "sx": 0.8,
+    "sy": 0.28,
+    "tht": false
+   },
+   {
+    "nummer": "3",
+    "form": "oval",
+    "x": -2.0,
+    "y": -0.0001,
+    "sx": 0.8,
+    "sy": 0.28,
+    "tht": false
+   },
+   {
+    "nummer": "4",
+    "form": "oval",
+    "x": -2.0,
+    "y": 0.5001,
+    "sx": 0.8,
+    "sy": 0.28,
+    "tht": false
+   },
+   {
+    "nummer": "5",
+    "form": "oval",
+    "x": -2.0,
+    "y": 0.9999,
+    "sx": 0.8,
+    "sy": 0.28,
+    "tht": false
+   },
+   {
+    "nummer": "6",
+    "form": "oval",
+    "x": -1.0,
+    "y": 1.9999,
+    "sx": 0.28,
+    "sy": 0.8,
+    "tht": false
+   },
+   {
+    "nummer": "7",
+    "form": "oval",
+    "x": -0.4999,
+    "y": 1.9999,
+    "sx": 0.28,
+    "sy": 0.8,
+    "tht": false
+   },
+   {
+    "nummer": "8",
+    "form": "oval",
+    "x": -0.0001,
+    "y": 1.9999,
+    "sx": 0.28,
+    "sy": 0.8,
+    "tht": false
+   },
+   {
+    "nummer": "9",
+    "form": "oval",
+    "x": 0.5001,
+    "y": 1.9999,
+    "sx": 0.28,
+    "sy": 0.8,
+    "tht": false
+   },
+   {
+    "nummer": "10",
+    "form": "oval",
+    "x": 0.9999,
+    "y": 1.9999,
+    "sx": 0.28,
+    "sy": 0.8,
+    "tht": false
+   },
+   {
+    "nummer": "11",
+    "form": "oval",
+    "x": 1.9999,
+    "y": 0.9999,
+    "sx": 0.8,
+    "sy": 0.28,
+    "tht": false
+   },
+   {
+    "nummer": "12",
+    "form": "oval",
+    "x": 1.9999,
+    "y": 0.5001,
+    "sx": 0.8,
+    "sy": 0.28,
+    "tht": false
+   },
+   {
+    "nummer": "13",
+    "form": "oval",
+    "x": 1.9999,
+    "y": -0.0001,
+    "sx": 0.8,
+    "sy": 0.28,
+    "tht": false
+   },
+   {
+    "nummer": "14",
+    "form": "oval",
+    "x": 1.9999,
+    "y": -0.4999,
+    "sx": 0.8,
+    "sy": 0.28,
+    "tht": false
+   },
+   {
+    "nummer": "15",
+    "form": "oval",
+    "x": 1.9999,
+    "y": -1.0,
+    "sx": 0.8,
+    "sy": 0.28,
+    "tht": false
+   },
+   {
+    "nummer": "16",
+    "form": "oval",
+    "x": 0.9999,
+    "y": -2.0,
+    "sx": 0.28,
+    "sy": 0.8,
+    "tht": false
+   },
+   {
+    "nummer": "17",
+    "form": "oval",
+    "x": 0.5001,
+    "y": -2.0,
+    "sx": 0.28,
+    "sy": 0.8,
+    "tht": false
+   },
+   {
+    "nummer": "18",
+    "form": "oval",
+    "x": -0.0001,
+    "y": -2.0,
+    "sx": 0.28,
+    "sy": 0.8,
+    "tht": false
+   },
+   {
+    "nummer": "19",
+    "form": "oval",
+    "x": -0.4999,
+    "y": -2.0,
+    "sx": 0.28,
+    "sy": 0.8,
+    "tht": false
+   },
+   {
+    "nummer": "20",
+    "form": "oval",
+    "x": -1.0,
+    "y": -2.0,
+    "sx": 0.28,
+    "sy": 0.8,
+    "tht": false
+   },
+   {
+    "nummer": "21",
+    "form": "rect",
+    "x": 0.0,
+    "y": 0.0,
+    "sx": 2.4,
+    "sy": 2.4,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.0,
+   "y": 0.0,
+   "b": 4.0,
+   "t": 4.0,
+   "dreh": "0,0,0"
+  }
+ },
+ "JLC_TSSOP-20_CH32V003": {
+  "lcsc": "C5187096",
+  "hoehe": 1.2,
+  "bemerkung": "CH32V003F4P6 TSSOP-20",
+  "pads": [
+   {
+    "nummer": "1",
+    "form": "oval",
+    "x": -2.9251,
+    "y": 2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "oval",
+    "x": -2.2751,
+    "y": 2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "3",
+    "form": "oval",
+    "x": -1.6251,
+    "y": 2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "4",
+    "form": "oval",
+    "x": -0.9751,
+    "y": 2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "5",
+    "form": "oval",
+    "x": -0.3249,
+    "y": 2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "6",
+    "form": "oval",
+    "x": 0.3251,
+    "y": 2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "7",
+    "form": "oval",
+    "x": 0.9751,
+    "y": 2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "8",
+    "form": "oval",
+    "x": 1.6251,
+    "y": 2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "9",
+    "form": "oval",
+    "x": 2.2751,
+    "y": 2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "10",
+    "form": "oval",
+    "x": 2.9251,
+    "y": 2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "20",
+    "form": "oval",
+    "x": -2.9251,
+    "y": -2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "19",
+    "form": "oval",
+    "x": -2.2751,
+    "y": -2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "18",
+    "form": "oval",
+    "x": -1.6251,
+    "y": -2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "17",
+    "form": "oval",
+    "x": -0.9751,
+    "y": -2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "16",
+    "form": "oval",
+    "x": -0.3249,
+    "y": -2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "15",
+    "form": "oval",
+    "x": 0.3251,
+    "y": -2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "14",
+    "form": "oval",
+    "x": 0.9751,
+    "y": -2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "13",
+    "form": "oval",
+    "x": 1.6251,
+    "y": -2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "12",
+    "form": "oval",
+    "x": 2.2751,
+    "y": -2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   },
+   {
+    "nummer": "11",
+    "form": "oval",
+    "x": 2.9251,
+    "y": -2.871,
+    "sx": 0.364,
+    "sy": 1.742,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": -911.4749,
+   "y": -683.7209,
+   "b": 6.4,
+   "t": 6.5,
+   "dreh": "0,0,90"
+  }
+ },
+ "JLC_JST_SH_SM02B-SRSS-TB": {
+  "lcsc": "C160402",
+  "hoehe": 2.95,
+  "bemerkung": "JST SH 2-pol. liegend",
+  "pads": [
+   {
+    "nummer": "MP",
+    "form": "rect",
+    "x": -1.8,
+    "y": 1.9375,
+    "sx": 1.2,
+    "sy": 1.8,
+    "tht": false
+   },
+   {
+    "nummer": "MP",
+    "form": "rect",
+    "x": 1.8,
+    "y": 1.9375,
+    "sx": 1.2,
+    "sy": 1.8,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 0.5,
+    "y": -1.9375,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": -0.5,
+    "y": -1.9375,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.0,
+   "y": 0.226,
+   "b": 4.0,
+   "t": 4.95,
+   "dreh": "0,0,0"
+  }
+ },
+ "JLC_JST_PH_S2B-PH-SM4-TB": {
+  "lcsc": "C295747",
+  "hoehe": 4.0,
+  "bemerkung": "JST PH 2-pol. liegend",
+  "pads": [
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": -1.0,
+    "y": -2.925,
+    "sx": 1.0,
+    "sy": 3.8,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 1.0,
+    "y": -2.925,
+    "sx": 1.0,
+    "sy": 3.8,
+    "tht": false
+   },
+   {
+    "nummer": "MP",
+    "form": "rect",
+    "x": 3.35,
+    "y": 2.925,
+    "sx": 1.5,
+    "sy": 3.4,
+    "tht": false
+   },
+   {
+    "nummer": "MP",
+    "form": "rect",
+    "x": -3.35,
+    "y": 2.925,
+    "sx": 1.5,
+    "sy": 3.4,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.0,
+   "y": 0.1,
+   "b": 7.9,
+   "t": 8.6,
+   "dreh": "0,0,0"
+  }
+ },
+ "JLC_SW_Alps_SKRTLAE010": {
+  "lcsc": "C110293",
+  "hoehe": 3.3,
+  "bemerkung": "ALPS SKRTLAE010 Taster seitlich (Pads 1/3 = Kontakt 1, wie KiCad-Footprint)",
+  "pads": [
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": -1.225,
+    "y": -0.9751,
+    "sx": 0.7498,
+    "sy": 1.7998,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 0.0147,
+    "y": -0.9751,
+    "sx": 0.5999,
+    "sy": 1.7998,
+    "tht": false
+   },
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": 1.225,
+    "y": -0.9751,
+    "sx": 0.7498,
+    "sy": 1.7998,
+    "tht": false
+   },
+   {
+    "nummer": "MP",
+    "form": "rect",
+    "x": -1.85,
+    "y": 0.9749,
+    "sx": 1.3,
+    "sy": 0.9002,
+    "tht": false
+   },
+   {
+    "nummer": "MP",
+    "form": "rect",
+    "x": 1.85,
+    "y": 0.9749,
+    "sx": 1.3,
+    "sy": 0.9002,
+    "tht": false
+   }
+  ],
+  "loecher": [
+   {
+    "x": 2.125,
+    "y": -0.075,
+    "d": 0.9
+   },
+   {
+    "x": -2.125,
+    "y": -0.075,
+    "d": 0.9
+   }
+  ],
+  "umriss": {
+   "x": 0.0,
+   "y": 0.197,
+   "b": 4.6,
+   "t": 3.56,
+   "dreh": "0,0,0"
+  }
+ },
+ "SW_Panasonic_EVQP7J01P": {
+  "lcsc": "C2828254",
+  "hoehe": 1.35,
+  "bemerkung": "Panasonic EVQP7J01P, Taster seitlich 3,5 x 3,55 x 1,35 mm",
+  "pads": [
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": 1.7,
+    "y": -0.75,
+    "sx": 1.8,
+    "sy": 1.1,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 1.7,
+    "y": 0.7499,
+    "sx": 1.8,
+    "sy": 1.1,
+    "tht": false
+   },
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": -1.7,
+    "y": -0.75,
+    "sx": 1.8,
+    "sy": 1.1,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": -1.7,
+    "y": 0.7499,
+    "sx": 1.8,
+    "sy": 1.1,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.005,
+   "y": 0.3249,
+   "b": 4.7,
+   "t": 3.55,
+   "dreh": "0,0,0"
+  }
+ },
+ "JLC_LED_RGB_MHS110CRGBCT_seitlich": {
+  "lcsc": "C397052",
+  "hoehe": 1.5,
+  "bemerkung": "MEIHUA MHS110CRGBCT RGB seitlich abstrahlend, gemeinsame Anode (1 = Anode, 2 = B, 3 = G, 4 = R)",
+  "pads": [
+   {
+    "nummer": "4",
+    "form": "rect",
+    "x": -1.3,
+    "y": -0.1375,
+    "sx": 0.5,
+    "sy": 0.8,
+    "tht": false
+   },
+   {
+    "nummer": "3",
+    "form": "rect",
+    "x": -0.4,
+    "y": 0.1374,
+    "sx": 0.5,
+    "sy": 0.55,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 0.3999,
+    "y": 0.1374,
+    "sx": 0.5,
+    "sy": 0.55,
+    "tht": false
+   },
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": 1.2999,
+    "y": -0.1375,
+    "sx": 0.5,
+    "sy": 0.8,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": -0.0001,
+   "y": -0.6211,
+   "b": 3.02,
+   "t": 1.51,
+   "dreh": "0,0,0"
+  }
+ },
+ "JLC_JST_SH_SM12B-SRSS-TB": {
+  "lcsc": "C160411",
+  "hoehe": 2.95,
+  "bemerkung": "JST SH 12-pol. liegend (Kabel L <-> R)",
+  "pads": [
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": -5.5,
+    "y": -1.9375,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": -4.5,
+    "y": -1.9375,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "3",
+    "form": "rect",
+    "x": -3.5,
+    "y": -1.9375,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "4",
+    "form": "rect",
+    "x": -2.5,
+    "y": -1.9375,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "5",
+    "form": "rect",
+    "x": -1.5,
+    "y": -1.9375,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "6",
+    "form": "rect",
+    "x": -0.5,
+    "y": -1.9375,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "7",
+    "form": "rect",
+    "x": 0.5,
+    "y": -1.9375,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "8",
+    "form": "rect",
+    "x": 1.5,
+    "y": -1.9375,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "9",
+    "form": "rect",
+    "x": 2.5,
+    "y": -1.9375,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "10",
+    "form": "rect",
+    "x": 3.5,
+    "y": -1.9375,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "11",
+    "form": "rect",
+    "x": 4.502,
+    "y": -1.936,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "12",
+    "form": "rect",
+    "x": 5.5,
+    "y": -1.9375,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "MP",
+    "form": "rect",
+    "x": 6.8,
+    "y": 1.9375,
+    "sx": 1.5,
+    "sy": 2.0,
+    "tht": false
+   },
+   {
+    "nummer": "MP",
+    "form": "rect",
+    "x": -6.8,
+    "y": 1.9375,
+    "sx": 1.5,
+    "sy": 2.0,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.0,
+   "y": 0.138,
+   "b": 14.0,
+   "t": 4.95,
+   "dreh": "0,0,0"
+  }
+ },
+ "JLC_JST_SH_SM04B-SRSS-TB": {
+  "lcsc": "C160404",
+  "hoehe": 2.95,
+  "bemerkung": "JST SH 4-pol. liegend (Akku + NTC)",
+  "pads": [
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": -0.4998,
+    "y": -1.938,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": -1.4998,
+    "y": -1.938,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "4",
+    "form": "rect",
+    "x": 1.5004,
+    "y": -1.9375,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "3",
+    "form": "rect",
+    "x": 0.5004,
+    "y": -1.9376,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "MP",
+    "form": "rect",
+    "x": -2.8,
+    "y": 1.9375,
+    "sx": 1.2,
+    "sy": 1.8,
+    "tht": false
+   },
+   {
+    "nummer": "MP",
+    "form": "rect",
+    "x": 2.8001,
+    "y": 1.938,
+    "sx": 1.2,
+    "sy": 1.8,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.0,
+   "y": 0.0,
+   "b": 6.0,
+   "t": 4.95,
+   "dreh": "0,0,0"
+  }
+ },
+ "JLC_UFL_Hirose_U.FL-R-SMT-1": {
+  "lcsc": "C88374",
+  "hoehe": 1.25,
+  "bemerkung": "Hirose U.FL-R-SMT-1(80) Koax-Buchse 50 Ohm (1 = Signal, 2 = Masse beidseitig)",
+  "pads": [
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 1.475,
+    "y": -0.7624,
+    "sx": 1.05,
+    "sy": 2.2,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": -1.475,
+    "y": -0.7624,
+    "sx": 1.05,
+    "sy": 2.2,
+    "tht": false
+   },
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": 0.0,
+    "y": 0.7623,
+    "sx": 1.0,
+    "sy": 1.05,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.0,
+   "y": -0.7624,
+   "b": 3.0,
+   "t": 3.1,
+   "dreh": "0,0,0"
+  }
+ },
+ "JLC_D_SOD-123_B5819W": {
+  "lcsc": "C8598",
+  "hoehe": 1.35,
+  "bemerkung": "B5819W Schottky 1 A 40 V (SOD-123), Pad 1 = Kathode",
+  "pads": [
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": 1.7,
+    "y": 0.0,
+    "sx": 1.2,
+    "sy": 0.95,
+    "tht": false
+   },
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": -1.7,
+    "y": 0.0,
+    "sx": 1.2,
+    "sy": 0.95,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.0,
+   "y": 0.0,
+   "b": 3.85,
+   "t": 1.7,
+   "dreh": "0,0,0"
+  }
+ },
+ "JLC_JST_SH_SM07B-SRSS-TB": {
+  "lcsc": "C160406",
+  "hoehe": 2.95,
+  "bemerkung": "JST SH 7-pol. liegend (Kabel L <-> R)",
+  "pads": [
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": -3.0,
+    "y": -2.0875,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": -2.0,
+    "y": -2.0875,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "3",
+    "form": "rect",
+    "x": -1.0,
+    "y": -2.0875,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "4",
+    "form": "rect",
+    "x": 0.0,
+    "y": -2.0875,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "5",
+    "form": "rect",
+    "x": 1.0,
+    "y": -2.0875,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "6",
+    "form": "rect",
+    "x": 1.9999,
+    "y": -2.0875,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   },
+   {
+    "nummer": "MP",
+    "form": "rect",
+    "x": -4.3,
+    "y": 2.0875,
+    "sx": 1.2,
+    "sy": 1.8,
+    "tht": false
+   },
+   {
+    "nummer": "MP",
+    "form": "rect",
+    "x": 4.3,
+    "y": 2.0875,
+    "sx": 1.2,
+    "sy": 1.8,
+    "tht": false
+   },
+   {
+    "nummer": "7",
+    "form": "rect",
+    "x": 3.0,
+    "y": -2.0875,
+    "sx": 0.6,
+    "sy": 1.55,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": -0.0,
+   "y": 0.1935,
+   "b": 9.0,
+   "t": 4.95,
+   "dreh": "0,0,0"
+  }
+ },
+ "JLC_SOT-583-8_TPS2116DRL": {
+  "lcsc": "C3235557",
+  "hoehe": 0.6,
+  "bemerkung": "TPS2116DRLR SOT-583 (DRL), Pad-Geometrie EasyEDA/JLC (Pad 1 links, Pads 1-4 und 5-8 gegenüber, gegen den Uhrzeigersinn); Höhe 0,6 mm max. laut TI DRL0008A",
+  "pads": [
+   {
+    "nummer": "1",
+    "form": "rect",
+    "x": -0.7501,
+    "y": 0.6401,
+    "sx": 0.28,
+    "sy": 0.68,
+    "tht": false
+   },
+   {
+    "nummer": "2",
+    "form": "rect",
+    "x": -0.2499,
+    "y": 0.6401,
+    "sx": 0.28,
+    "sy": 0.68,
+    "tht": false
+   },
+   {
+    "nummer": "3",
+    "form": "rect",
+    "x": 0.2499,
+    "y": 0.6401,
+    "sx": 0.28,
+    "sy": 0.68,
+    "tht": false
+   },
+   {
+    "nummer": "4",
+    "form": "rect",
+    "x": 0.7501,
+    "y": 0.6401,
+    "sx": 0.28,
+    "sy": 0.68,
+    "tht": false
+   },
+   {
+    "nummer": "5",
+    "form": "rect",
+    "x": 0.7501,
+    "y": -0.6401,
+    "sx": 0.28,
+    "sy": 0.68,
+    "tht": false
+   },
+   {
+    "nummer": "6",
+    "form": "rect",
+    "x": 0.2499,
+    "y": -0.6401,
+    "sx": 0.28,
+    "sy": 0.68,
+    "tht": false
+   },
+   {
+    "nummer": "7",
+    "form": "rect",
+    "x": -0.2499,
+    "y": -0.6401,
+    "sx": 0.28,
+    "sy": 0.68,
+    "tht": false
+   },
+   {
+    "nummer": "8",
+    "form": "rect",
+    "x": -0.7501,
+    "y": -0.6401,
+    "sx": 0.28,
+    "sy": 0.68,
+    "tht": false
+   }
+  ],
+  "loecher": [],
+  "umriss": {
+   "x": 0.0,
+   "y": 0.0,
+   "b": 2.1,
+   "t": 1.6,
+   "dreh": "0,0,0"
+  }
+ }
+}
